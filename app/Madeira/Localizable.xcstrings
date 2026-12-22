@@ -506,7 +506,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "留空则使用游戏主文件夹。保留文件扩展名，并确认目录结构符合你的模组。"
+            "value": "现有文件夹留空时，文件会放到游戏主目录。请保留文件扩展名，并确认模组要求的目录结构。"
           }
         }
       }
@@ -536,7 +536,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此外观下触控按钮的示例"
+            "value": "此外观下触控操作的预览"
           }
         }
       }
@@ -546,7 +546,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "A 到 Z"
+            "value": "从 A 到 Z"
           }
         }
       }
@@ -556,7 +556,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "首次从 Valve 自己的更新服务器下载约 %@。每个文件在使用前都会按固定的 SHA-256 校验。"
+            "value": "首次下载约 %@，文件来自 Valve 更新服务器。BCD 使用文件前都会按预设的 SHA-256 校验。"
           }
         }
       }
@@ -566,7 +566,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "约 25 MB，直接来自微软服务器。BCD 只保留运行时的 DLL（与微软原版一致），不会执行下载内容。下载即视为接受微软对该运行时的许可条款。"
+            "value": "约 25 MB，直接从微软服务器下载。BCD 只保留微软提供的运行时 DLL，不会运行下载内容。下载即表示你接受该运行时的微软许可条款。"
           }
         }
       }
@@ -746,7 +746,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "已为这款游戏的下一次运行做好准备。进入游戏后，请从游戏内菜单开始采样。"
+            "value": "已准备好在下次运行此游戏时采样。进入游戏后，可从游戏内菜单开始采样。"
           }
         }
       }
@@ -756,7 +756,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从 Valve 更新服务器下载约 73 MB，每个文件都会校验 SHA-256。期间不会在 Windows 中运行任何程序。"
+            "value": "约 73 MB，来自 Valve 更新服务器；每个文件都会按已知的 SHA-256 校验。下载期间不会在 Windows 中运行任何程序。"
           }
         }
       }
@@ -983,7 +983,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "恢复为先到先得"
+            "value": "恢复为按加入顺序排列"
           }
         }
       }
@@ -1013,7 +1013,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "电量 %lld%%"
+            "value": "电量：%lld%%"
           }
         }
       }
@@ -1023,7 +1023,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "电量 %lld%%，正在充电"
+            "value": "电量：%lld%%，正在充电"
           }
         }
       }
@@ -1063,7 +1063,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "中心跟随拇指"
+            "value": "摇杆中心跟随触点"
           }
         }
       }
@@ -1083,7 +1083,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "“检查设置”会测试连接并准备好开发者磁盘映像；“清除磁盘映像”会让 BCD 重新获取该映像。"
+            "value": "“检查设置”会测试连接并准备开发者磁盘映像；“清除磁盘映像”会让 BCD 重新下载该映像。"
           }
         }
       }
@@ -1133,7 +1133,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在这台设备上试玩后，请选择结果。"
+            "value": "在这台设备上试玩后，选择对应的测试结果。"
           }
         }
       }
@@ -1253,7 +1253,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "代码：%@"
+            "value": "配对码：%@"
           }
         }
       }
@@ -1283,7 +1283,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "连接平台账户，浏览你拥有的游戏。"
+            "value": "连接平台账户即可浏览已拥有的游戏。"
           }
         }
       }
@@ -1343,7 +1343,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "继续玩 %@"
+            "value": "继续游玩 %@"
           }
         }
       }
@@ -1373,7 +1373,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "复制该行"
+            "value": "复制此行"
           }
         }
       }
@@ -1413,7 +1413,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "按 [StikDebug 配对文件指南](https://github.com/StikDebug/StikDebug-Guide/blob/main/pairing_file.md)，在电脑上为这台 %@ 创建配对文件。"
+            "value": "按照 [StikDebug 配对文件指南](https://github.com/StikDebug/StikDebug-Guide/blob/main/pairing_file.md)，在电脑上为这台 %@ 创建配对文件。"
           }
         }
       }
@@ -1453,7 +1453,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "游戏文件夹内的目标位置"
+            "value": "游戏文件夹中的目标路径"
           }
         }
       }
@@ -1463,7 +1463,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dock 只使用它已知的客户端版本；其他版本一律拒绝。"
+            "value": "Dock 只接受已验证的客户端版本，其他版本无法使用。"
           }
         }
       }
@@ -1483,7 +1483,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "完成编辑"
+            "value": "编辑完成"
           }
         }
       }
@@ -1503,7 +1503,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "文字设置完成"
+            "value": "文字编辑完成"
           }
         }
       }
@@ -1523,7 +1523,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "拖动移动 · 捏合调整大小"
+            "value": "拖动以移动 · 捏合以调整大小"
           }
         }
       }
@@ -1533,7 +1533,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "动态区域"
+            "value": "动态触控区"
           }
         }
       }
@@ -1553,7 +1553,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "每次游玩时，BCD 会转交给 StikDebug 启用 JIT，之后自行返回。"
+            "value": "每次启动游戏时，BCD 都会交由 StikDebug 启用 JIT，随后自动返回。"
           }
         }
       }
@@ -1573,7 +1573,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "现在启用 JIT 时，无论选择哪种方式，这一次都会使用内置 helper。“检查设置”会测试连接并准备好开发者磁盘映像；“清除磁盘映像”会让 BCD 重新获取该映像。"
+            "value": "立即启用 JIT 时，本次会使用内置辅助工具，无论当前选择哪种方式。“检查设置”会测试连接并准备好开发者磁盘映像；“清除磁盘映像”会让 BCD 重新获取该映像。"
           }
         }
       }
@@ -1583,7 +1583,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "启用 JIT 失败"
+            "value": "JIT 启用失败"
           }
         }
       }
@@ -1603,7 +1603,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "所有没有独立列表的游戏"
+            "value": "适用于没有专属列表的所有游戏"
           }
         }
       }
@@ -1795,7 +1795,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "测量时间内的 Guest FPS"
+            "value": "采样期间的 Guest FPS"
           }
         }
       }
@@ -1805,7 +1805,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "保持到下一次按键"
+            "value": "保持按下，直到按下另一个键"
           }
         }
       }
@@ -1815,7 +1815,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "下面是将要进行的设置，每一步都可跳过，之后也能回来处理。"
+            "value": "接下来会引导你完成这些设置。每一步都可以跳过，之后也能回来设置。"
           }
         }
       }
@@ -1825,7 +1825,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "触摸前隐藏圆环"
+            "value": "触摸后再显示圆环"
           }
         }
       }
@@ -1865,7 +1865,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "键鼠模式下，这个手柄输入也会触发此按键。再次轻点可取消关联。"
+            "value": "在键盘和鼠标模式下，此手柄输入也会触发这个按键。再次轻点可取消关联。"
           }
         }
       }
@@ -1905,7 +1905,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "把文件或文件夹安装到游戏内的新路径。现有文件会保留。"
+            "value": "将文件或文件夹安装到游戏中的新路径；不会覆盖现有文件。"
           }
         }
       }
@@ -2001,7 +2001,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "来自 WineHQ：下载约 42 MB，占用约 130 MB。多数游戏不需要，可随时在设置中添加。"
+            "value": "此组件来自 WineHQ，下载约 42 MB，在设备上占用约 130 MB。多数游戏用不到；你随时可以在“设置”中添加。"
           }
         }
       }
@@ -2021,7 +2021,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "账户已不再订阅、但仍留在本设备上的项目，例如游戏为某个服务器下载的内容。"
+            "value": "账户已取消订阅、但仍保留在本设备上的项目，例如游戏为服务器下载的内容。"
           }
         }
       }
@@ -2031,7 +2031,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "接下来打开它的页面：用“在 Steam 上查找”或封面图补全美术资源，“选项”中保存其设置。"
+            "value": "接下来会打开游戏页面。你可以通过“在 Steam 上查找”或选择封面图添加美术素材，并在“选项”中调整设置。"
           }
         }
       }
@@ -2061,7 +2061,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "JIT 已关闭。轻点以开启 JIT"
+            "value": "JIT 已关闭。开启 JIT"
           }
         }
       }
@@ -2072,7 +2072,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "快捷指令会用到 **LocalDevVPN**，请保留安装。"
+            "value": "要使用此快捷指令，请保留 **LocalDevVPN**。"
           }
         }
       }
@@ -2092,12 +2092,21 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "保留屏幕上的内容？"
+            "value": "要保留当前屏幕上的布局吗？"
           }
         }
       }
     },
-    "LAST": {},
+    "LAST": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近"
+          }
+        }
+      }
+    },
     "LB": {},
     "Later": {
       "localizations": {
@@ -2124,7 +2133,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "布局，%@"
+            "value": "布局：%@"
           }
         }
       }
@@ -2134,7 +2143,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "让 BCD 来放置"
+            "value": "由 BCD 自动放置"
           }
         }
       }
@@ -2144,7 +2153,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "开始游戏吧"
+            "value": "准备开始游戏"
           }
         }
       }
@@ -2164,7 +2173,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "仅限本游戏的配置行，格式同 BCD 配置的 key = value。从下次启动起，覆盖 BCD 的配置。"
+            "value": "仅对本游戏生效的配置行，格式为 key = value。从下次启动起，这些设置优先于 BCD 全局配置。"
           }
         }
       }
@@ -2244,7 +2253,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在 Steam 商店查找这款游戏，选中它会获得名称和商店图片。"
+            "value": "在 Steam 商店中查找这款游戏。选中游戏后，BCD 会使用其名称和商店图片。"
           }
         }
       }
@@ -2264,7 +2273,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "主标签页。使用左右肩键切换。"
+            "value": "主标签页。按手柄左右肩键切换。"
           }
         }
       }
@@ -2284,7 +2293,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "游玩时测量 Guest 帧提交。可在游戏内菜单开始、暂停或结束采样；间隔两秒以上不计入。"
+            "value": "游玩时采样 Guest 帧提交情况。可在游戏内菜单开始、暂停或结束采样；两秒及以上的间隔不计入结果。"
           }
         }
       }
@@ -2304,7 +2313,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "更多按键：F1 到 F12、Win、Alt+Tab"
+            "value": "更多按键：F1 至 F12、Win、Alt+Tab"
           }
         }
       }
@@ -2394,7 +2403,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "还没有 Windows 游戏。你在 itch.io 购买或领取的游戏，以及收藏集中的游戏都会显示在这里。轻点“刷新”可重新读取列表。"
+            "value": "还没有 Windows 游戏。在 itch.io 购买或领取的游戏，以及 itch.io 收藏集中的游戏，都会显示在这里。轻点“刷新”可重新读取账户游戏列表。"
           }
         }
       }
@@ -2404,7 +2413,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有连接？离线副本会共享 BCD 自带的快捷指令；在列表中选择“快捷指令”。"
+            "value": "没有网络连接？可共享 BCD 附带的离线快捷指令，并在列表中选择“快捷指令”。"
           }
         }
       }
@@ -2414,7 +2423,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "这里没有文件夹或程序。用“文件”App 将游戏复制到 BCD › wine › drive_c。"
+            "value": "这里没有文件夹或程序。请用“文件”App 将游戏复制到 BCD › wine › drive_c。"
           }
         }
       }
@@ -2494,7 +2503,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "该平台暂无规则。"
+            "value": "此平台没有规则。"
           }
         }
       }
@@ -2514,7 +2523,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你还没有安装任何 Steam 游戏。轻点游戏并“安装”，BCD 会从 Steam 下载；轻点“开始游戏”会通过 Valve 的 Steam 客户端启动。"
+            "value": "你还没有安装 Steam 游戏。轻点一款游戏并选择“安装”，BCD 就会从 Steam 下载；下载完成后轻点“开始游戏”，即可通过 Valve 的 Steam 客户端启动。"
           }
         }
       }
@@ -2534,7 +2543,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "安装未完成"
+            "value": "尚未安装完成"
           }
         }
       }
@@ -2544,7 +2553,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "未安装 · 来自 SteamAnyAspectRatioMods 目录的可选屏幕适配补丁。"
+            "value": "未安装 · 可选的画面适配补丁，来自 SteamAnyAspectRatioMods 目录。"
           }
         }
       }
@@ -2654,7 +2663,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "默认关闭。游戏崩溃、卡死或被 iOS 关闭后，下次启动会尝试一条已知修复，只在游戏能继续运行时保留。你自己的配置始终优先，每次尝试都需要重启 BCD。"
+            "value": "默认关闭。游戏崩溃、卡住或被 iOS 关闭后，下次启动时会尝试一条已知修复配置；只有游戏能多推进一些，才会保留该配置。你自己的配置始终优先，每次尝试都需要重启 BCD。"
           }
         }
       }
@@ -2694,7 +2703,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "每行一项设置；# 开头是注释。例如：fence-chain = 6、dxmt = d3d11.mipClampBC=1、env.FEX_MULTIBLOCK = 1。env.NAME = value 会为游戏设置环境变量。"
+            "value": "每行写一项设置；以 # 开头的行是注释。例如：fence-chain = 6、dxmt = d3d11.mipClampBC=1、env.FEX_MULTIBLOCK = 1。env.NAME = value 格式的行会为游戏设置环境变量。"
           }
         }
       }
@@ -2704,7 +2713,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "轻点一次保持，再次轻点松开"
+            "value": "轻点一次保持按下，再轻点一次松开"
           }
         }
       }
@@ -2714,7 +2723,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "轻点一次保持此按键，再次轻点松开"
+            "value": "轻点一次保持按键，再轻点一次松开"
           }
         }
       }
@@ -2764,7 +2773,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开游戏菜单。拖动可移动。"
+            "value": "打开游戏菜单。拖动可移动此按键。"
           }
         }
       }
@@ -2815,7 +2824,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在游戏库中选择游戏并轻点“安装”，它会直接从对应平台下载到本设备。"
+            "value": "在游戏库中选择一款游戏并轻点“安装”，即可从对应平台直接下载到本设备。"
           }
         }
       }
@@ -2835,7 +2844,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "选择此设备开启 JIT 的方式"
+            "value": "选择此设备启用 JIT 的方式"
           }
         }
       }
@@ -2865,7 +2874,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "默认为玩家 1，可在此更改；更改后，手柄就能在你旁边作为玩家 1。"
+            "value": "默认由触控操作控制玩家 1。你可以在此更改玩家编号，让手柄作为玩家 1 与你同时游玩。"
           }
         }
       }
@@ -2986,7 +2995,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "最近游玩"
+            "value": "最近玩过"
           }
         }
       }
@@ -2996,7 +3005,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "推荐设置是游戏在 BCD 测试中跑过的配置行和开关。游戏首次被识别时应用；之后你的修改会保留到重置。重置不改动游戏自身文件，包括存档和游戏内选项。"
+            "value": "推荐设置是 BCD 测试这款游戏时使用的配置行和开关。BCD 首次识别游戏时会应用这些设置；之后，你的改动会一直保留，直到重置。重置不会改动游戏文件、存档或游戏内选项。"
           }
         }
       }
@@ -3076,7 +3085,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用固定版本替换：BCD 会重命名旧文件夹（不删除），并保留已安装的游戏。"
+            "value": "替换为指定版本。BCD 会重命名旧文件夹（不会删除），并保留已安装的游戏。"
           }
         }
       }
@@ -3086,7 +3095,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "替换原始游戏文件，并保留 .bak 备份以便干净卸载。"
+            "value": "替换游戏原文件，并保留 .bak 备份，以便卸载时还原。"
           }
         }
       }
@@ -3146,7 +3155,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "运行次数"
+            "value": "可运行"
           }
         }
       }
@@ -3156,7 +3165,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "已采样分钟数"
+            "value": "采样时长（分钟）"
           }
         }
       }
@@ -3196,7 +3205,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "搜索 itch.io 或粘贴游戏链接，把免费游戏加入此游戏库并在这里安装。"
+            "value": "搜索 itch.io 或粘贴游戏链接，将免费游戏添加到游戏库并在此安装。"
           }
         }
       }
@@ -3296,7 +3305,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "“设置 › .NET Framework”用于添加或移除 Wine Mono。"
+            "value": "前往“设置 › .NET Framework”添加或移除 Wine Mono。"
           }
         }
       }
@@ -3306,7 +3315,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "“设置 › BCD Dock”列出 BCD 中已安装的 Steam 游戏并可在此启动。"
+            "value": "前往“设置 › BCD Dock”查看 BCD 中已安装的 Steam 游戏并启动游戏。"
           }
         }
       }
@@ -3316,7 +3325,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "“设置 › JIT”可切换方式或添加配对文件。"
+            "value": "前往“设置 › JIT”切换启用方式或添加配对文件。"
           }
         }
       }
@@ -3326,7 +3335,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示此规则包含的全部内容"
+            "value": "显示此规则包含的所有内容"
           }
         }
       }
@@ -3416,7 +3425,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "部分帧事件丢失。"
+            "value": "部分帧事件未能记录。"
           }
         }
       }
@@ -3426,7 +3435,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "有些游戏基于微软 .NET Framework，BCD 用 Wine Mono（Wine 项目的开源 .NET 运行时）运行它们。"
+            "value": "有些游戏使用微软 .NET Framework 编写。BCD 通过 Wine Mono（Wine 项目的开源 .NET 运行时）运行这些游戏。"
           }
         }
       }
@@ -3436,7 +3445,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "有些游戏首次启动前会让 Steam 运行一次安装程序（如运行时）。Dock 会在 Valve 客户端启动前先运行尚未完成的，然后把该游戏设为“跳过”。"
+            "value": "有些游戏会要求 Steam 在首次启动前运行一次安装程序，例如安装运行时。Valve 的客户端启动前，Dock 会先运行尚未完成的安装程序，然后将游戏设为“跳过”。"
           }
         }
       }
@@ -3476,7 +3485,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "排序游戏"
+            "value": "游戏排序"
           }
         }
       }
@@ -3527,7 +3536,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Steam 云与本设备上的 %@ 存档不一致，请打开其页面选择要保留的版本。"
+            "value": "Steam 云端与本设备上的 %@ 存档不一致。请打开游戏页面，选择要保留的版本。"
           }
         }
       }
@@ -3557,7 +3566,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Steam 尚未确认这些游戏是否有创意工坊，在游戏库中下拉即可刷新。"
+            "value": "Steam 尚未提供这些游戏是否支持创意工坊的信息。请在游戏库页面下拉刷新。"
           }
         }
       }
@@ -3583,7 +3592,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "第 %lld 步："
+            "value": "步骤 %lld："
           }
         }
       }
@@ -3663,7 +3672,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "先同步"
+            "value": "先同步存档"
           }
         }
       }
@@ -3673,7 +3682,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "先轻点 **添加快捷指令**，再在“快捷指令”App 中轻点 **添加快捷指令**。"
+            "value": "轻点 **添加快捷指令**，再在“快捷指令”App 中轻点 **添加快捷指令**。"
           }
         }
       }
@@ -3693,7 +3702,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "轻点保持"
+            "value": "轻点以保持按下"
           }
         }
       }
@@ -3703,7 +3712,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "“测试”检查本地连接；“检查设置”还会用 BCD 的 helper 验证这台 %@。"
+            "value": "“测试”会检查本地连接；“检查设置”还会使用 BCD 内置工具验证这台 %@。"
           }
         }
       }
@@ -3713,7 +3722,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此按键上的文字：%@。轻点更改"
+            "value": "按键文字：%@。轻点以更改"
           }
         }
       }
@@ -3723,7 +3732,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "JIT 快捷指令会处理网络：轻点“启用 JIT”时连接 LocalDevVPN，无 Wi-Fi 时关闭蜂窝数据；游戏开始运行后恢复原状，包括你原本开启的 VPN。"
+            "value": "JIT 快捷指令会自动处理网络。轻点“启用 JIT”后，它会连接 LocalDevVPN；如果没有 Wi-Fi，还会关闭蜂窝数据。游戏启动后，它会断开 LocalDevVPN、恢复蜂窝数据，并重新连接你之前开启的 VPN。"
           }
         }
       }
@@ -3733,7 +3742,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "验证码还没准备好，或者已经超时。"
+            "value": "二维码还没准备好，或者已经超时。"
           }
         }
       }
@@ -3743,7 +3752,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "屏幕上的按键会一直保留，直到你选择另一个布局。此操作无法撤销。"
+            "value": "屏幕上的按键会一直保留，直到你选择其他布局。此操作无法撤销。"
           }
         }
       }
@@ -3763,7 +3772,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "布局编辑器会在 App 内此处打开。"
+            "value": "布局编辑器会在此 App 中打开。"
           }
         }
       }
@@ -3783,7 +3792,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "屏幕上的按键按横屏设备布局。"
+            "value": "屏幕按键针对横屏设备排列。"
           }
         }
       }
@@ -3803,7 +3812,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此 Steam 账户还没有 Windows 游戏。轻点“刷新”可重新读取列表。"
+            "value": "此 Steam 账户中还没有 Windows 游戏。轻点“刷新”可重新读取账户游戏列表。"
           }
         }
       }
@@ -3833,7 +3842,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "相当于 1 号手柄：摇杆为模拟量，LT/RT 为全行程；真实手柄可同时使用。"
+            "value": "这些按键相当于 1 号手柄。摇杆支持模拟输入，LT 和 RT 始终按到底；也可以同时使用实体手柄。"
           }
         }
       }
@@ -3843,7 +3852,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "这些按键尚未保存到布局中。切换布局会替换它们。"
+            "value": "这些按键尚未保存到任何布局。切换布局会替换当前按键。"
           }
         }
       }
@@ -3883,7 +3892,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录 Steam 时使用的名称，通常不是邮箱地址。"
+            "value": "这是你登录 Steam 时使用的名称，通常不是你的电子邮件地址。"
           }
         }
       }
@@ -3903,7 +3912,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "要添加自己的游戏，用“文件”App 将文件夹复制到 BCD › wine › drive_c，再选择“添加游戏”。"
+            "value": "要添加自己的游戏，请用“文件”App 将游戏文件夹复制到 BCD › wine › drive_c，然后选择“添加游戏”。"
           }
         }
       }
@@ -3913,7 +3922,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "玩 Steam 游戏：在游戏库中打开它，轻点“安装”，再轻点“开始游戏”。"
+            "value": "玩 Steam 游戏：在游戏库中打开游戏，轻点“安装”，然后轻点“开始游戏”。"
           }
         }
       }
@@ -3943,7 +3952,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "请尝试更短的标题，或选择其他平台。"
+            "value": "请缩短游戏名称，或选择其他平台。"
           }
         }
       }
@@ -3973,7 +3982,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "请将设备横放"
+            "value": "请将设备转为横屏"
           }
         }
       }
@@ -3993,7 +4002,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "输入 BCD 显示的代码；它也会出现在屏幕顶部横幅和通知中。"
+            "value": "输入 BCD 显示的配对码。你也可以在屏幕顶部的横幅或通知中找到它。"
           }
         }
       }
@@ -4003,7 +4012,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "当“设置”要求输入时，请输入以下代码："
+            "value": "当“设置”提示输入时，请输入这个配对码："
           }
         }
       }
@@ -4033,7 +4042,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "单个文件最大 1 GiB，单个模组最大 4 GiB；文件夹或 ZIP 会作为一个新文件夹安装。"
+            "value": "单个文件最多 1 GiB，每个模组最多 4 GiB。文件夹或 ZIP 会作为一个新文件夹安装。"
           }
         }
       }
@@ -4083,7 +4092,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "使用上下键选择频道，左右键调整。按 B 完成。"
+            "value": "按上、下键选择频道，按左、右键调整。按 B 完成。"
           }
         }
       }
@@ -4149,7 +4158,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "通过 BCD Dock 启动游戏时，BCD 会把此登录信息交给 Valve 的 Steam 客户端，由 Steam 确认游戏是否为你所有。"
+            "value": "通过 BCD Dock 启动游戏时，BCD 会将此登录信息交给 Valve 的 Steam 客户端，以便 Steam 验证你是否拥有该游戏。"
           }
         }
       }
@@ -4159,7 +4168,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Windows 游戏由 x86 代码构成，BCD 会在运行时转译，而 iOS 只有开启 JIT 后才允许这样做。请选择这台 %@ 获取 JIT 的方式。"
+            "value": "Windows 游戏使用 x86 代码，BCD 会在运行时进行转译；iOS 仅允许在启用 JIT 后这样做。请选择这台 %@ 启用 JIT 的方式。"
           }
         }
       }
@@ -4229,7 +4238,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的 Steam 游戏会显示在这里，由 BCD 自行安装。"
+            "value": "你的 Steam 游戏会显示在这里，BCD 可直接安装。"
           }
         }
       }
@@ -4239,7 +4248,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "游戏库会显示你拥有的所有游戏，无论是否已安装。"
+            "value": "游戏库会显示你拥有的所有游戏，无论是否安装。"
           }
         }
       }
@@ -4249,7 +4258,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的游戏库，你的配色。"
+            "value": "为游戏库搭配你的专属配色。"
           }
         }
       }
@@ -4269,7 +4278,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的密码只会发送给 Steam，BCD 从不保存。"
+            "value": "你的密码只会发送给 Steam，BCD 不会保存。"
           }
         }
       }
@@ -4279,7 +4288,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的密码只会发送给 Steam，不会发往别处；BCD 从不保存。登录后，BCD 会把 Steam 的登录令牌保存在这台 %@ 的钥匙串中，直到你退出登录。"
+            "value": "你的密码只会发送给 Steam，不会发往其他地方；BCD 不会保存密码。登录后，BCD 会将 Steam 登录令牌保存在这台 %@ 的钥匙串中，直到你退出登录。"
           }
         }
       }
@@ -4369,7 +4378,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "标准 %@"
+            "value": "默认值：%@"
           }
         }
       }
