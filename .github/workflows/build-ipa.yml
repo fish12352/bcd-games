@@ -27,7 +27,9 @@ concurrency:
 
 jobs:
   build:
-    runs-on: xcode-27
+    # The xcode-27 hosted pool has been failing to acquire a runner (Dec 2026).
+    # BCDTVOutput.swift compiles without the iOS 27 accessory API with `compiler(< 6.4)`.
+    runs-on: macos-26
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
