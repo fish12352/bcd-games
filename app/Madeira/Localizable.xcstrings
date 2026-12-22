@@ -1,0 +1,4400 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@  %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@  %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@  %2$@"
+          }
+        }
+      }
+    },
+    "%@ free": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可用 %@"
+          }
+        }
+      }
+    },
+    "%@ free of %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ free of %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共 %2$@，可用 %1$@"
+          }
+        }
+      }
+    },
+    "%@ free on the external drive": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外置驱动器可用 %@"
+          }
+        }
+      }
+    },
+    "%@ free on this device": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机可用 %@"
+          }
+        }
+      }
+    },
+    "%@ of %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ of %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ / %2$@"
+          }
+        }
+      }
+    },
+    "%@ of %@ · %@ files": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ of %2$@ · %3$@ files"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ / %2$@ · %3$@ 个文件"
+          }
+        }
+      }
+    },
+    "%@ options": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 个选项"
+          }
+        }
+      }
+    },
+    "%@ store page": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 的商店页面"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · README reports": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · README 报告"
+          }
+        }
+      }
+    },
+    "%@ · iOS %@ · BCD %lld%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · iOS %2$@ · BCD %3$lld%4$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · iOS %2$@ · BCD %3$lld%4$@"
+          }
+        }
+      }
+    },
+    "%@, %lld games": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@, %2$lld games"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@，%2$lld 款游戏"
+          }
+        }
+      }
+    },
+    "%@/s": {},
+    "%@: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@：%2$@"
+          }
+        }
+      }
+    },
+    "%@: not in this build": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：此版本中没有"
+          }
+        }
+      }
+    },
+    "%@: x %@, y %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: x %2$@, y %3$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@：x %2$@，y %3$@"
+          }
+        }
+      }
+    },
+    "%lld": {},
+    "%lld / %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        }
+      }
+    },
+    "%lld file%@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld file%2$@ · %3$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld 个文件 · %3$@"
+          }
+        }
+      }
+    },
+    "%lld games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 款游戏"
+          }
+        }
+      }
+    },
+    "%lld items to download": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待下载 %lld 项"
+          }
+        }
+      }
+    },
+    "%lld matches": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匹配到 %lld 个"
+          }
+        }
+      }
+    },
+    "%lld of %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld MB": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld MB"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld MB"
+          }
+        }
+      }
+    },
+    "%lld of %lld characters": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld characters"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld 个字符"
+          }
+        }
+      }
+    },
+    "%lld percent": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%%"
+          }
+        }
+      }
+    },
+    "%lld presses": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次按下"
+          }
+        }
+      }
+    },
+    "%lld programs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个程序"
+          }
+        }
+      }
+    },
+    "%lld seconds": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 秒"
+          }
+        }
+      }
+    },
+    "%lld selected": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已选 %lld 项"
+          }
+        }
+      }
+    },
+    "%lld unlocked of %lld shown": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld unlocked of %2$lld shown"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已显示 %2$lld 项，已解锁 %1$lld 项"
+          }
+        }
+      }
+    },
+    "%lld%%": {},
+    "%lld%% · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld%% · %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld%% · %2$@"
+          }
+        }
+      }
+    },
+    "+%lld more waiting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还有 %lld 个等待中"
+          }
+        }
+      }
+    },
+    "+%lld waiting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还有 %lld 个等待中"
+          }
+        }
+      }
+    },
+    "1 game": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 款游戏"
+          }
+        }
+      }
+    },
+    "1 item to download": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 个待下载项目"
+          }
+        }
+      }
+    },
+    "1 match": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 个匹配"
+          }
+        }
+      }
+    },
+    "1 press": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 次按下"
+          }
+        }
+      }
+    },
+    "1 program": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 个程序"
+          }
+        }
+      }
+    },
+    "1% high FPS": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1% 高帧率"
+          }
+        }
+      }
+    },
+    "1% low FPS": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1% 低帧率"
+          }
+        }
+      }
+    },
+    "@%@": {},
+    "A blank existing folder uses the game's main folder. Keep the file's extension and check the layout required by your mod.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "留空则使用游戏主文件夹。保留文件扩展名，并确认目录结构符合你的模组。"
+          }
+        }
+      }
+    },
+    "A fork of Madeira by Will Faust and its contributors, below.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madeira 的分支版本，作者 Will Faust 及贡献者见下。"
+          }
+        }
+      }
+    },
+    "A paid game needs buying on itch.io first. It then shows in the Library by itself, as do the games in your itch.io collections.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "付费游戏需先在 itch.io 购买，购买后会自动出现在游戏库；itch.io 收藏集中的游戏同理。"
+          }
+        }
+      }
+    },
+    "A sample of the touch controls in this look": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此外观下触控按钮的示例"
+          }
+        }
+      }
+    },
+    "A to Z": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A 到 Z"
+          }
+        }
+      }
+    },
+    "About %@ from Valve's own update servers, once. Every file is checked against a fixed SHA-256 before BCD uses it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "首次从 Valve 自己的更新服务器下载约 %@。每个文件在使用前都会按固定的 SHA-256 校验。"
+          }
+        }
+      }
+    },
+    "About 25 MB, straight from Microsoft's servers. BCD keeps only the runtime's DLLs, exactly as Microsoft ships them, and runs nothing from the download. Downloading means you accept Microsoft's license terms for the runtime.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "约 25 MB，直接来自微软服务器。BCD 只保留运行时的 DLL（与微软原版一致），不会执行下载内容。下载即视为接受微软对该运行时的许可条款。"
+          }
+        }
+      }
+    },
+    "Account name": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "账户名称"
+          }
+        }
+      }
+    },
+    "Account: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "账户：%@"
+          }
+        }
+      }
+    },
+    "Achievements": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成就"
+          }
+        }
+      }
+    },
+    "Add Wine Mono for games made with .NET": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为使用 .NET 制作的游戏添加 Wine Mono"
+          }
+        }
+      }
+    },
+    "Add a game": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加游戏"
+          }
+        }
+      }
+    },
+    "Add shortcut": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加快捷方式"
+          }
+        }
+      }
+    },
+    "Add text to this control": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为此按键添加文字"
+          }
+        }
+      }
+    },
+    "Add the shortcut": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加快捷指令"
+          }
+        }
+      }
+    },
+    "Add this game": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加这款游戏"
+          }
+        }
+      }
+    },
+    "Add to Desktop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加到桌面"
+          }
+        }
+      }
+    },
+    "Add to library": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加到游戏库"
+          }
+        }
+      }
+    },
+    "Adding…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在添加…"
+          }
+        }
+      }
+    },
+    "All games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部游戏"
+          }
+        }
+      }
+    },
+    "All stores": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部平台"
+          }
+        }
+      }
+    },
+    "Amazon account · %lld games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amazon 账户 · %lld 款游戏"
+          }
+        }
+      }
+    },
+    "Amazon account · reading your games…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amazon 账户 · 正在读取你的游戏…"
+          }
+        }
+      }
+    },
+    "Applying aspect ratio mod…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在应用宽高比模组…"
+          }
+        }
+      }
+    },
+    "Armed for the next session of this game. Start sampling from the in-game menu when you reach gameplay.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已为这款游戏的下一次运行做好准备。进入游戏后，请从游戏内菜单开始采样。"
+          }
+        }
+      }
+    },
+    "Around 73 MB from Valve's update servers, every file checked against a known SHA-256 hash. Nothing runs in Windows while this happens.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 Valve 更新服务器下载约 73 MB，每个文件都会校验 SHA-256。期间不会在 Windows 中运行任何程序。"
+          }
+        }
+      }
+    },
+    "Auto-tuned": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已自动调优"
+          }
+        }
+      }
+    },
+    "Average FPS": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均 FPS"
+          }
+        }
+      }
+    },
+    "BCD": {},
+    "BCD %@ (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "BCD %1$@ (%2$@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD %1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "BCD %@ is out.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD %@ 现已发布。"
+          }
+        }
+      }
+    },
+    "BCD Dock launches your installed Steam games with Valve's own Steam client, minus its desktop window. For that it needs a handful of client files, which BCD fetches straight from Valve.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD Dock 用 Valve 的 Steam 客户端启动已安装的 Steam 游戏，但不显示桌面窗口。这需要少量客户端文件，BCD 会直接从 Valve 获取。"
+          }
+        }
+      }
+    },
+    "BCD Dock starts your installed Steam games with Valve's own Steam client, which runs out of sight inside BCD instead of opening its desktop window. The client signs in as you and checks that each game is yours, so Steam alone decides whether a game may start.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD Dock 通过 Valve 的 Steam 客户端启动你已安装的 Steam 游戏；该客户端在 BCD 内静默运行，不显示桌面窗口。它会以你的身份登录并确认游戏是否为你所有，能否启动由 Steam 决定。"
+          }
+        }
+      }
+    },
+    "BCD and Madeira are built on Wine, FEX-Emu, DXMT by Feifan He (3Shain) with the Direct3D 9 frontend by David Acevedo (dacevedo12), rpmalloc by Mattias Jansson, StikDebug, StikJIT and idevice. Thank you to everyone who contributes to these projects.\n\nBCD is free software under the GNU General Public License, version 3, with additional terms for BCD's own files (LICENSE-BCD.md), and comes with NO WARRANTY. The licence: gnu.org/licenses/gpl-3.0. The source: github.com/thebcd69/bcd-games.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 和 Madeira 建立在 Wine、FEX-Emu、DXMT（Feifan He / 3Shain，Direct3D 9 前端由 David Acevedo / dacevedo12 编写）、Mattias Jansson 的 rpmalloc、StikDebug、StikJIT 和 idevice 之上。感谢所有为这些项目做出贡献的人。\n\nBCD 是自由软件，采用 GNU 通用公共许可证第 3 版，并对 BCD 自有文件附加条款（LICENSE-BCD.md），不提供任何担保。许可证：gnu.org/licenses/gpl-3.0。源码：github.com/thebcd69/bcd-games。"
+          }
+        }
+      }
+    },
+    "BCD brings your Windows games to this %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 能把 Windows 游戏带到你的这台 %@ 上。"
+          }
+        }
+      }
+    },
+    "BCD could not verify where this mod is installed. Its files were kept.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 无法确认此模组的安装位置，已保留其文件。"
+          }
+        }
+      }
+    },
+    "BCD gained a few things since your last setup:": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自上次设置以来，BCD 新增了以下内容："
+          }
+        }
+      }
+    },
+    "BCD keeps the sign-in in this device's Keychain until you sign out.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在你退出登录之前，登录信息会保存在本设备的钥匙串中。"
+          }
+        }
+      }
+    },
+    "BCD needs a restart": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 需要重启"
+          }
+        }
+      }
+    },
+    "BCD removes the mod files, restores any .bak backups, and reverts only the WINEDLLOVERRIDES entries this mod added.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 会删除模组文件、还原 .bak 备份，并且只撤销此模组添加的 WINEDLLOVERRIDES 条目。"
+          }
+        }
+      }
+    },
+    "BCD removes the original imported files. Changed or added files are kept.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 会移除最初导入的文件。修改过或新增的文件会保留。"
+          }
+        }
+      }
+    },
+    "BCD renames the current client folder (nothing is deleted) and moves your games, saves and settings into the new one.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 会重命名当前客户端文件夹（不删除），并把游戏、存档和设置移入新文件夹。"
+          }
+        }
+      }
+    },
+    "BCD stores the pairing file in this %@'s Keychain.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 会把配对文件存入这台 %@ 的钥匙串。"
+          }
+        }
+      }
+    },
+    "BCD's JIT helpers use a compatible local VPN to reach this %@. If you already have a working connection, continue and test it in Settings › JIT.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BCD 的 JIT helper 通过兼容的本地 VPN 连接这台 %@。如果你已有可用连接，可以直接继续，并在“设置 › JIT”中测试。"
+          }
+        }
+      }
+    },
+    "BUILT IN": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内置"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回"
+          }
+        }
+      }
+    },
+    "Back to %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回 %@"
+          }
+        }
+      }
+    },
+    "Back to Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回设置"
+          }
+        }
+      }
+    },
+    "Back to first come, first served": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复为先到先得"
+          }
+        }
+      }
+    },
+    "Back to the first keys": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回第一组按键"
+          }
+        }
+      }
+    },
+    "Back to the game": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回游戏"
+          }
+        }
+      }
+    },
+    "Battery %lld percent": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电量 %lld%%"
+          }
+        }
+      }
+    },
+    "Battery %lld percent, charging": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电量 %lld%%，正在充电"
+          }
+        }
+      }
+    },
+    "Bringing %@'s saves up to date with Steam Cloud before it starts…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启动前，正在将 %@ 的存档与 Steam 云同步到最新…"
+          }
+        }
+      }
+    },
+    "By %@ · Downloaded on demand (SHA-256 verified)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作者：%@ · 按需下载（已校验 SHA-256）"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        }
+      }
+    },
+    "Center follows thumb": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中心跟随拇指"
+          }
+        }
+      }
+    },
+    "Change": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更改"
+          }
+        }
+      }
+    },
+    "Check setup tests the connection and gets the Developer Disk Image ready. Clear disk image makes BCD fetch that image again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“检查设置”会测试连接并准备好开发者磁盘映像；“清除磁盘映像”会让 BCD 重新获取该映像。"
+          }
+        }
+      }
+    },
+    "Checking…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在检查…"
+          }
+        }
+      }
+    },
+    "Choose a color": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择颜色"
+          }
+        }
+      }
+    },
+    "Choose an .exe, .bat or .cmd in drive_c to place as a shortcut on the Windows Desktop.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 drive_c 中选择一个 .exe、.bat 或 .cmd，作为快捷方式放到 Windows 桌面。"
+          }
+        }
+      }
+    },
+    "Choose saves": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择存档"
+          }
+        }
+      }
+    },
+    "Choose the result after trying this game on this device.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在这台设备上试玩后，请选择结果。"
+          }
+        }
+      }
+    },
+    "Choose your DLC": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择你的 DLC"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除"
+          }
+        }
+      }
+    },
+    "Clear the search": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除搜索"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      }
+    },
+    "Close BCD": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭 BCD"
+          }
+        }
+      }
+    },
+    "Close Options": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭选项"
+          }
+        }
+      }
+    },
+    "Close Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭设置"
+          }
+        }
+      }
+    },
+    "Close the key bar": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭按键栏"
+          }
+        }
+      }
+    },
+    "Close the keyboard": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭键盘"
+          }
+        }
+      }
+    },
+    "Closing…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在关闭…"
+          }
+        }
+      }
+    },
+    "Code": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "验证码"
+          }
+        }
+      }
+    },
+    "Code: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代码：%@"
+          }
+        }
+      }
+    },
+    "Color profile": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色彩配置"
+          }
+        }
+      }
+    },
+    "Compatibility": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "兼容性"
+          }
+        }
+      }
+    },
+    "Connect a store account to browse the games you own.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接平台账户，浏览你拥有的游戏。"
+          }
+        }
+      }
+    },
+    "Connect to Wi-Fi, tap **Start pairing**, and allow access to the local network.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接 Wi-Fi，轻点 **开始配对**，并允许访问本地网络。"
+          }
+        }
+      }
+    },
+    "Connect your Steam account": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接你的 Steam 账户"
+          }
+        }
+      }
+    },
+    "Connect your local VPN and use **Test** in **Settings › JIT** before starting a game.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启动游戏前，先连接本地 VPN，并在 **设置 › JIT** 中轻点 **测试**。"
+          }
+        }
+      }
+    },
+    "Connect your local VPN and use **Test** in **Settings › JIT** to check it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接本地 VPN，并在 **设置 › JIT** 中轻点 **测试** 检查连接。"
+          }
+        }
+      }
+    },
+    "Continue playing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续游戏"
+          }
+        }
+      }
+    },
+    "Continue playing %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续玩 %@"
+          }
+        }
+      }
+    },
+    "Controllers": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手柄"
+          }
+        }
+      }
+    },
+    "Copied": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已复制"
+          }
+        }
+      }
+    },
+    "Copies the line": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制该行"
+          }
+        }
+      }
+    },
+    "Copy a game's folder into BCD › wine › drive_c with the Files app, then choose its program here: the .exe, .bat or .cmd that starts the game.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用“文件”App 把游戏文件夹复制到 BCD › wine › drive_c，然后在这里选择启动程序：.exe、.bat 或 .cmd。"
+          }
+        }
+      }
+    },
+    "Copy a game's folder into BCD › wine › drive_c with the Files app, then tap + Add a game.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用“文件”App 把游戏文件夹复制到 BCD › wine › drive_c，然后轻点 + 添加游戏。"
+          }
+        }
+      }
+    },
+    "Could not close": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法关闭"
+          }
+        }
+      }
+    },
+    "Create this %@'s pairing file on a computer by following the [StikDebug pairing-file guide](https://github.com/StikDebug/StikDebug-Guide/blob/main/pairing_file.md).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按 [StikDebug 配对文件指南](https://github.com/StikDebug/StikDebug-Guide/blob/main/pairing_file.md)，在电脑上为这台 %@ 创建配对文件。"
+          }
+        }
+      }
+    },
+    "Creates a Windows shortcut on the Desktop so you can launch this program from Explorer.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在桌面创建 Windows 快捷方式，可从资源管理器启动此程序。"
+          }
+        }
+      }
+    },
+    "Default": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认"
+          }
+        }
+      }
+    },
+    "Delete “%@”?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除“%@”？"
+          }
+        }
+      }
+    },
+    "Destination inside the game folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏文件夹内的目标位置"
+          }
+        }
+      }
+    },
+    "Dock uses only the client builds it knows; any other build is refused.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dock 只使用它已知的客户端版本；其他版本一律拒绝。"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
+          }
+        }
+      }
+    },
+    "Done editing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成编辑"
+          }
+        }
+      }
+    },
+    "Done moving the HUD": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HUD 移动完成"
+          }
+        }
+      }
+    },
+    "Done with the text": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字设置完成"
+          }
+        }
+      }
+    },
+    "Downloads": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下载"
+          }
+        }
+      }
+    },
+    "Drag to move · pinch to resize": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拖动移动 · 捏合调整大小"
+          }
+        }
+      }
+    },
+    "Dynamic zone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动态区域"
+          }
+        }
+      }
+    },
+    "EA account": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EA 账户"
+          }
+        }
+      }
+    },
+    "Each time you play, BCD hands over to StikDebug for JIT and then comes back on its own.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每次游玩时，BCD 会转交给 StikDebug 启用 JIT，之后自行返回。"
+          }
+        }
+      }
+    },
+    "Enable JIT": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用 JIT"
+          }
+        }
+      }
+    },
+    "Enable JIT with it now uses the built-in helper this once, whatever method is chosen. Check setup tests the connection and gets the Developer Disk Image ready. Clear disk image makes BCD fetch that image again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现在启用 JIT 时，无论选择哪种方式，这一次都会使用内置 helper。“检查设置”会测试连接并准备好开发者磁盘映像；“清除磁盘映像”会让 BCD 重新获取该映像。"
+          }
+        }
+      }
+    },
+    "Enabling JIT Failed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用 JIT 失败"
+          }
+        }
+      }
+    },
+    "Epic account": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Epic 账户"
+          }
+        }
+      }
+    },
+    "Every game that has no list of its own": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有没有独立列表的游戏"
+          }
+        }
+      }
+    },
+    "Every option BCD reads from bcd.cfg, with what its code says about each. Most are read when BCD starts. Standard leaves an option out of the file; on a controller, Y puts one back. The memory switches are in Memory & performance.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这里列出 BCD 会从 bcd.cfg 读取的所有选项，以及代码中对每项的说明。大多数选项在 BCD 启动时读取。“标准”表示从文件中移除该选项；使用手柄时，按 Y 可以把它加回来。内存相关开关位于“内存与性能”。"
+          }
+        }
+      }
+    },
+    "Existing folder (optional)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现有文件夹（可选）"
+          }
+        }
+      }
+    },
+    "Experimental on iOS: overrides %@ and may conflict with DXMT. Remove it if the game shows a black screen or crashes.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 上的实验性功能：会覆盖 %@，并可能与 DXMT 冲突。如果游戏黑屏或崩溃，请移除。"
+          }
+        }
+      }
+    },
+    "External drive: %@ free": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外置驱动器：可用 %@"
+          }
+        }
+      }
+    },
+    "FPS": {},
+    "Fetch the Steam client files that BCD Dock needs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取 BCD Dock 所需的 Steam 客户端文件"
+          }
+        }
+      }
+    },
+    "Files in this mod": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此模组中的文件"
+          }
+        }
+      }
+    },
+    "Filter by store": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按平台筛选"
+          }
+        }
+      }
+    },
+    "Filter library. %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筛选游戏库。%@"
+          }
+        }
+      }
+    },
+    "Find a game": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查找游戏"
+          }
+        }
+      }
+    },
+    "Find a game on itch.io": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 itch.io 上查找游戏"
+          }
+        }
+      }
+    },
+    "Find an option": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查找选项"
+          }
+        }
+      }
+    },
+    "Fn ›": {},
+    "Free space unknown": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可用空间未知"
+          }
+        }
+      }
+    },
+    "Game config": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏配置"
+          }
+        }
+      }
+    },
+    "Game menu": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏菜单"
+          }
+        }
+      }
+    },
+    "Game name, or its itch.io link": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏名称或它的 itch.io 链接"
+          }
+        }
+      }
+    },
+    "Games that need the Visual C++ runtime won't start until it's downloaded. Settings › Visual C++ runtime gets it any time.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要 Visual C++ 运行时的游戏，在下载完成前无法启动。可随时在“设置 › Visual C++ 运行时”中获取。"
+          }
+        }
+      }
+    },
+    "Get Microsoft's Visual C++ runtime, which most games need": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取大多数游戏需要的微软 Visual C++ 运行时"
+          }
+        }
+      }
+    },
+    "Go to update": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前往更新"
+          }
+        }
+      }
+    },
+    "Guest FPS over the measured minutes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测量时间内的 Guest FPS"
+          }
+        }
+      }
+    },
+    "Held for the next key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持到下一次按键"
+          }
+        }
+      }
+    },
+    "Here is what we'll set up. Every step is optional, and you can come back to any of them later.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下面是将要进行的设置，每一步都可跳过，之后也能回来处理。"
+          }
+        }
+      }
+    },
+    "Hide ring until touched": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触摸前隐藏圆环"
+          }
+        }
+      }
+    },
+    "I closed BCD": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我关闭了 BCD"
+          }
+        }
+      }
+    },
+    "If you previously downloaded LocalDevVPN, try redownloading it from your App Store account.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果之前下载过 LocalDevVPN，请尝试从你的 App Store 账户重新下载。"
+          }
+        }
+      }
+    },
+    "In Settings › Privacy & Security › Developer Mode, scroll to the bottom and tap **Pair with %@**.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在“设置 › 隐私与安全性 › 开发者模式”中滚动到底部，轻点 **与 %@ 配对**。"
+          }
+        }
+      }
+    },
+    "In keyboard-and-mouse mode, this controller input presses this control too. Tap it again to unlink.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "键鼠模式下，这个手柄输入也会触发此按键。再次轻点可取消关联。"
+          }
+        }
+      }
+    },
+    "Install": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装"
+          }
+        }
+      }
+    },
+    "Install WireGuard from the App Store, share the Loopback config to WireGuard, connect the tunnel, then tap Test.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 App Store 安装 WireGuard，将 Loopback 配置共享给它，连接隧道，然后轻点“测试”。"
+          }
+        }
+      }
+    },
+    "Install [StikDebug](https://github.com/StikDebug/StikDebug/releases/latest) and add this %@'s pairing file to it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装 [StikDebug](https://github.com/StikDebug/StikDebug/releases/latest)，并将这台 %@ 的配对文件添加到其中。"
+          }
+        }
+      }
+    },
+    "Install a file or a folder at a new path inside the game. Existing files are kept.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把文件或文件夹安装到游戏内的新路径。现有文件会保留。"
+          }
+        }
+      }
+    },
+    "Install anyway": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仍然安装"
+          }
+        }
+      }
+    },
+    "Install aspect ratio mod?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装宽高比模组？"
+          }
+        }
+      }
+    },
+    "Install mod": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装模组"
+          }
+        }
+      }
+    },
+    "Install this game to download its Workshop items.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装此游戏后才能下载它的创意工坊项目。"
+          }
+        }
+      }
+    },
+    "Installed · INI set to %@ (game resolution is now %@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Installed · INI set to %1$@ (game resolution is now %2$@)."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安装 · INI 已设为 %1$@（游戏分辨率现为 %2$@）。"
+          }
+        }
+      }
+    },
+    "Installed · INI set to %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安装 · INI 已设为 %@。"
+          }
+        }
+      }
+    },
+    "Installed.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安装。"
+          }
+        }
+      }
+    },
+    "It closed by itself": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "它自行关闭了"
+          }
+        }
+      }
+    },
+    "It comes from WineHQ: roughly 42 MB to download and about 130 MB on the device. Most games don't need it, and Settings can add it at any time.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自 WineHQ：下载约 42 MB，占用约 130 MB。多数游戏不需要，可随时在设置中添加。"
+          }
+        }
+      }
+    },
+    "It froze": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "它卡住了"
+          }
+        }
+      }
+    },
+    "Items still on this device that your account no longer subscribes to, for example ones a game downloaded for a server.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "账户已不再订阅、但仍留在本设备上的项目，例如游戏为某个服务器下载的内容。"
+          }
+        }
+      }
+    },
+    "Its page opens next: there, Find on Steam or a cover picture gives it its art, and Options holds its settings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接下来打开它的页面：用“在 Steam 上查找”或封面图补全美术资源，“选项”中保存其设置。"
+          }
+        }
+      }
+    },
+    "JIT is enabled": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JIT 已启用"
+          }
+        }
+      }
+    },
+    "JIT is not enabled": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JIT 未启用"
+          }
+        }
+      }
+    },
+    "JIT is off. Turn JIT on": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JIT 已关闭。轻点以开启 JIT"
+          }
+        }
+      }
+    },
+    "JIT…": {},
+    "Keep **LocalDevVPN** installed for the shortcut.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷指令会用到 **LocalDevVPN**，请保留安装。"
+          }
+        }
+      }
+    },
+    "Keep the local VPN connected while StikDebug enables JIT.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StikDebug 启用 JIT 期间，请保持本地 VPN 连接。"
+          }
+        }
+      }
+    },
+    "Keep what’s on screen?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留屏幕上的内容？"
+          }
+        }
+      }
+    },
+    "LAST": {},
+    "LB": {},
+    "Later": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "稍后"
+          }
+        }
+      }
+    },
+    "Layout": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "布局"
+          }
+        }
+      }
+    },
+    "Layout, %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "布局，%@"
+          }
+        }
+      }
+    },
+    "Let BCD place it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让 BCD 来放置"
+          }
+        }
+      }
+    },
+    "Let's get you playing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始游戏吧"
+          }
+        }
+      }
+    },
+    "Library": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏库"
+          }
+        }
+      }
+    },
+    "Lines for this game alone, in the key = value form of BCD's own config. For this game they win over BCD's config, from its next start.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅限本游戏的配置行，格式同 BCD 配置的 key = value。从下次启动起，覆盖 BCD 的配置。"
+          }
+        }
+      }
+    },
+    "Live": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时"
+          }
+        }
+      }
+    },
+    "Live log": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时日志"
+          }
+        }
+      }
+    },
+    "Loading from Steam…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在从 Steam 加载…"
+          }
+        }
+      }
+    },
+    "Local import is available for Steam games installed on this device. For supported games, Steam Workshop manages downloads separately.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本地导入适用于本设备上的 Steam 游戏；支持的游戏由 Steam 创意工坊另行管理下载。"
+          }
+        }
+      }
+    },
+    "Lock": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锁定"
+          }
+        }
+      }
+    },
+    "Locked": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已锁定"
+          }
+        }
+      }
+    },
+    "Locked · unlock to move, resize or remove": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已锁定 · 解锁后可移动、调整大小或移除"
+          }
+        }
+      }
+    },
+    "Look this game up in Steam's store. The one you choose gives it its name and the store's pictures.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Steam 商店查找这款游戏，选中它会获得名称和商店图片。"
+          }
+        }
+      }
+    },
+    "Looking…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在查找…"
+          }
+        }
+      }
+    },
+    "Main tabs. Use the left and right shoulder buttons to switch.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主标签页。使用左右肩键切换。"
+          }
+        }
+      }
+    },
+    "Measure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测量"
+          }
+        }
+      }
+    },
+    "Measure guest frame submissions during play. Start, pause or finish sampling in the in-game menu. Gaps of two seconds or more are excluded.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游玩时测量 Guest 帧提交。可在游戏内菜单开始、暂停或结束采样；间隔两秒以上不计入。"
+          }
+        }
+      }
+    },
+    "Mods": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模组"
+          }
+        }
+      }
+    },
+    "More keys: F1 to F12, Win, Alt+Tab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更多按键：F1 到 F12、Win、Alt+Tab"
+          }
+        }
+      }
+    },
+    "Most Windows games are built with Microsoft's Visual C++ and won't start without its runtime files. BCD can fetch them from Microsoft and keep them on this device.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多数 Windows 游戏需要微软 Visual C++ 运行时，缺少就无法启动。BCD 可从微软获取并保存在本设备上。"
+          }
+        }
+      }
+    },
+    "Move it onto this %@ through Files or AirDrop.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过“文件”或隔空投送把它移到这台 %@ 上。"
+          }
+        }
+      }
+    },
+    "Move the key bar": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移动按键栏"
+          }
+        }
+      }
+    },
+    "Move the magnifier bar": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移动放大镜栏"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名称"
+          }
+        }
+      }
+    },
+    "New filename": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新文件名"
+          }
+        }
+      }
+    },
+    "New folder name": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新文件夹名称"
+          }
+        }
+      }
+    },
+    "No Steam games are installed yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未安装任何 Steam 游戏。"
+          }
+        }
+      }
+    },
+    "No Windows games yet. Games you buy or claim on itch.io show here, and so do the games in your itch.io collections. Refresh reads the account's list again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有 Windows 游戏。你在 itch.io 购买或领取的游戏，以及收藏集中的游戏都会显示在这里。轻点“刷新”可重新读取列表。"
+          }
+        }
+      }
+    },
+    "No connection? Offline copy shares the shortcut that comes with BCD; pick Shortcuts in the list.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有连接？离线副本会共享 BCD 自带的快捷指令；在列表中选择“快捷指令”。"
+          }
+        }
+      }
+    },
+    "No folders or programs here. Use the Files app to copy games into BCD › wine › drive_c.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这里没有文件夹或程序。用“文件”App 将游戏复制到 BCD › wine › drive_c。"
+          }
+        }
+      }
+    },
+    "No game called \"%@\" here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这里没有名为“%@”的游戏。"
+          }
+        }
+      }
+    },
+    "No games in this catalog": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此目录中没有游戏"
+          }
+        }
+      }
+    },
+    "No imported mods.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有导入的模组。"
+          }
+        }
+      }
+    },
+    "No layouts yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有布局。"
+          }
+        }
+      }
+    },
+    "No matching games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有匹配的游戏"
+          }
+        }
+      }
+    },
+    "No reviewed device tests for this game yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这款游戏还没有经过审核的设备测试结果。"
+          }
+        }
+      }
+    },
+    "No reviewed tests": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有经过审核的测试"
+          }
+        }
+      }
+    },
+    "No rule is in this store.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "该平台暂无规则。"
+          }
+        }
+      }
+    },
+    "No subscribed items. Browse the Workshop to add some.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未订阅任何项目。去创意工坊浏览并订阅。"
+          }
+        }
+      }
+    },
+    "None of your Steam games is installed yet. Tap one, then Install; BCD downloads it from Steam and Play starts it with Valve's own Steam client.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你还没有安装任何 Steam 游戏。轻点游戏并“安装”，BCD 会从 Steam 下载；轻点“开始游戏”会通过 Valve 的 Steam 客户端启动。"
+          }
+        }
+      }
+    },
+    "Not checked yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未检查。"
+          }
+        }
+      }
+    },
+    "Not fully installed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装未完成"
+          }
+        }
+      }
+    },
+    "Not installed · Optional screen-fit patch from the SteamAnyAspectRatioMods catalog.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未安装 · 来自 SteamAnyAspectRatioMods 目录的可选屏幕适配补丁。"
+          }
+        }
+      }
+    },
+    "Not installed · Will match this game's display size (%@).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未安装 · 将适配此游戏的显示尺寸（%@）。"
+          }
+        }
+      }
+    },
+    "Not now": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂不"
+          }
+        }
+      }
+    },
+    "Not signed in": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未登录"
+          }
+        }
+      }
+    },
+    "Nothing downloading": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有正在下载的内容"
+          }
+        }
+      }
+    },
+    "Nothing found.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到任何内容。"
+          }
+        }
+      }
+    },
+    "Nothing is downloading": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有任何正在下载的内容"
+          }
+        }
+      }
+    },
+    "Nothing matches “%@”.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有与“%@”匹配的内容。"
+          }
+        }
+      }
+    },
+    "Nothing yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      }
+    },
+    "Off by default. After this game crashes, freezes or is closed by iOS, the next start tries one known fix line and keeps it only if the game gets further. Your own config always wins, and each try needs BCD to restart.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认关闭。游戏崩溃、卡死或被 iOS 关闭后，下次启动会尝试一条已知修复，只在游戏能继续运行时保留。你自己的配置始终优先，每次尝试都需要重启 BCD。"
+          }
+        }
+      }
+    },
+    "Offline play only: %@. Do not use online.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅限离线游玩：%@。请勿在线使用。"
+          }
+        }
+      }
+    },
+    "Offline? Share the local copy instead, then pick Shortcuts from the list.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "离线？改为共享本地副本，然后在列表中选择“快捷指令”。"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启"
+          }
+        }
+      }
+    },
+    "One setting a line; a line that starts with # is a note. For example: fence-chain = 6, dxmt = d3d11.mipClampBC=1, env.FEX_MULTIBLOCK = 1. An env.NAME = value line sets an environment variable for the game.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每行一项设置；# 开头是注释。例如：fence-chain = 6、dxmt = d3d11.mipClampBC=1、env.FEX_MULTIBLOCK = 1。env.NAME = value 会为游戏设置环境变量。"
+          }
+        }
+      }
+    },
+    "One tap holds it, the next lets go": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点一次保持，再次轻点松开"
+          }
+        }
+      }
+    },
+    "One tap holds the control, the next lets go": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点一次保持此按键，再次轻点松开"
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开"
+          }
+        }
+      }
+    },
+    "Open JIT Setup": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 JIT 设置"
+          }
+        }
+      }
+    },
+    "Open a Steam game and tap Install: BCD downloads it itself. When it is done, tap Play.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开一款 Steam 游戏，轻点“安装”让 BCD 自行下载；完成后轻点“开始游戏”。"
+          }
+        }
+      }
+    },
+    "Opens Settings at Updates": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开“设置”中的“更新”页面"
+          }
+        }
+      }
+    },
+    "Opens the game menu. Drag to move it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开游戏菜单。拖动可移动。"
+          }
+        }
+      }
+    },
+    "P%lld": {},
+    "PC address (optional)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电脑地址（可选）"
+          }
+        }
+      }
+    },
+    "Pair Again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新配对"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密码"
+          }
+        }
+      }
+    },
+    "Paste the API key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "粘贴 API 密钥"
+          }
+        }
+      }
+    },
+    "Pick a game in your library and choose Install. It downloads straight from its store onto this device.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在游戏库中选择游戏并轻点“安装”，它会直接从对应平台下载到本设备。"
+          }
+        }
+      }
+    },
+    "Pick a game to play": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择要玩的游戏"
+          }
+        }
+      }
+    },
+    "Pick how this device turns on JIT": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择此设备开启 JIT 的方式"
+          }
+        }
+      }
+    },
+    "Play": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始游戏"
+          }
+        }
+      }
+    },
+    "Play anyway": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仍要开始"
+          }
+        }
+      }
+    },
+    "Player 1 unless you choose another: a controller can then be Player 1 beside you.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认为玩家 1，可在此更改；更改后，手柄就能在你旁边作为玩家 1。"
+          }
+        }
+      }
+    },
+    "Playroom": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏厅"
+          }
+        }
+      }
+    },
+    "Port": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "端口"
+          }
+        }
+      }
+    },
+    "Profile name": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "配置名称"
+          }
+        }
+      }
+    },
+    "QR code for signing in to Steam": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于登录 Steam 的二维码"
+          }
+        }
+      }
+    },
+    "Queue": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "队列"
+          }
+        }
+      }
+    },
+    "RB": {},
+    "Radial menu": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轮盘菜单"
+          }
+        }
+      }
+    },
+    "Read Microsoft's license terms": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阅读微软的许可条款"
+          }
+        }
+      }
+    },
+    "Reading mod…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在读取模组…"
+          }
+        }
+      }
+    },
+    "Reading your subscriptions…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在读取你的订阅…"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已就绪"
+          }
+        }
+      }
+    },
+    "Ready to play": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以开始游戏"
+          }
+        }
+      }
+    },
+    "Recently played": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近游玩"
+          }
+        }
+      }
+    },
+    "Recommended settings are the config lines and switches this game ran with in BCD's tests. A game gets them the first time BCD sees it; after that, your own changes stay until you reset. A reset does not touch the game's own files: its saves and its in-game options.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "推荐设置是游戏在 BCD 测试中跑过的配置行和开关。游戏首次被识别时应用；之后你的修改会保留到重置。重置不改动游戏自身文件，包括存档和游戏内选项。"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新"
+          }
+        }
+      }
+    },
+    "Refresh library": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新游戏库"
+          }
+        }
+      }
+    },
+    "Remove %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除 %@"
+          }
+        }
+      }
+    },
+    "Remove aspect ratio mod?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要移除宽高比模组吗？"
+          }
+        }
+      }
+    },
+    "Remove mod": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除模组"
+          }
+        }
+      }
+    },
+    "Remove this control": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除此按键"
+          }
+        }
+      }
+    },
+    "Remove this mod?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要移除此模组吗？"
+          }
+        }
+      }
+    },
+    "Replace them with the pinned build. BCD renames the old folder (nothing is deleted) and keeps your installed games.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用固定版本替换：BCD 会重命名旧文件夹（不删除），并保留已安装的游戏。"
+          }
+        }
+      }
+    },
+    "Replaces original game files and keeps a .bak backup for clean removal.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "替换原始游戏文件，并保留 .bak 备份以便干净卸载。"
+          }
+        }
+      }
+    },
+    "Restart BCD": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重启 BCD"
+          }
+        }
+      }
+    },
+    "Results depend on each test’s device, software and settings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果取决于每次测试所用的设备、软件和设置。"
+          }
+        }
+      }
+    },
+    "Rumble": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "振动"
+          }
+        }
+      }
+    },
+    "Run the JIT shortcut": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行 JIT 快捷指令"
+          }
+        }
+      }
+    },
+    "Running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行中"
+          }
+        }
+      }
+    },
+    "Runs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行次数"
+          }
+        }
+      }
+    },
+    "Sampled minutes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已采样分钟数"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
+          }
+        }
+      }
+    },
+    "Save color profile": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存色彩配置"
+          }
+        }
+      }
+    },
+    "Search": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索"
+          }
+        }
+      }
+    },
+    "Search itch.io or paste a game's link, add a free game to this library and install it here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索 itch.io 或粘贴游戏链接，把免费游戏加入此游戏库并在这里安装。"
+          }
+        }
+      }
+    },
+    "Search owned games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索已拥有的游戏"
+          }
+        }
+      }
+    },
+    "Search the Workshop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索创意工坊"
+          }
+        }
+      }
+    },
+    "Send": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送"
+          }
+        }
+      }
+    },
+    "Send Log": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送日志"
+          }
+        }
+      }
+    },
+    "Sending…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在发送…"
+          }
+        }
+      }
+    },
+    "Sent for review · %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送审核 · %@"
+          }
+        }
+      }
+    },
+    "Sent. Your code: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送。你的代码：%@"
+          }
+        }
+      }
+    },
+    "Set up a local connection for JIT": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为 JIT 设置本地连接"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
+        }
+      }
+    },
+    "Settings › .NET Framework adds or removes Wine Mono.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“设置 › .NET Framework”用于添加或移除 Wine Mono。"
+          }
+        }
+      }
+    },
+    "Settings › BCD Dock shows the Steam games installed in BCD and launches them.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“设置 › BCD Dock”列出 BCD 中已安装的 Steam 游戏并可在此启动。"
+          }
+        }
+      }
+    },
+    "Settings › JIT lets you switch methods or add a pairing file.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“设置 › JIT”可切换方式或添加配对文件。"
+          }
+        }
+      }
+    },
+    "Shows everything this rule holds": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示此规则包含的全部内容"
+          }
+        }
+      }
+    },
+    "Sign in to Steam": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录 Steam"
+          }
+        }
+      }
+    },
+    "Sign in to see the games you own on Epic Games and install them.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录后查看你在 Epic Games 拥有的游戏并安装。"
+          }
+        }
+      }
+    },
+    "Sign in to see the games your Amazon account owns, download them and play them in BCD.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录后查看 Amazon 账户拥有的游戏，下载并在 BCD 中游玩。"
+          }
+        }
+      }
+    },
+    "Sign in to see the games your EA account owns, download them and play them in BCD.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录后查看 EA 账户拥有的游戏，下载并在 BCD 中游玩。"
+          }
+        }
+      }
+    },
+    "Sign in to see your GOG games, download them and play them in BCD.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录后查看你的 GOG 游戏，下载并在 BCD 中游玩。"
+          }
+        }
+      }
+    },
+    "Sign in to see your Steam games, download them and play them through BCD Dock.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录后查看你的 Steam 游戏，下载并通过 BCD Dock 游玩。"
+          }
+        }
+      }
+    },
+    "Sign in with an API key to see the games you bought or claimed on itch.io, add free games, and install them in BCD.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 API 密钥登录，查看你在 itch.io 购买或领取的游戏、添加免费游戏，并在 BCD 中安装。"
+          }
+        }
+      }
+    },
+    "Signed out. Installed itch.io games stay and still play. Sign in again with an API key to see your library and to update games.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已退出登录；已安装的 itch.io 游戏仍可游玩。重新用 API 密钥登录即可查看游戏库并更新游戏。"
+          }
+        }
+      }
+    },
+    "Some frame events were lost.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分帧事件丢失。"
+          }
+        }
+      }
+    },
+    "Some games are written for Microsoft's .NET Framework. BCD plays them with Wine Mono, the open-source .NET runtime from the Wine project.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有些游戏基于微软 .NET Framework，BCD 用 Wine Mono（Wine 项目的开源 .NET 运行时）运行它们。"
+          }
+        }
+      }
+    },
+    "Some games ask Steam to run setup programs once, such as runtimes, before their first start. Dock runs the ones not done yet before Valve's client starts, then sets the game to Skip.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有些游戏首次启动前会让 Steam 运行一次安装程序（如运行时）。Dock 会在 Valve 客户端启动前先运行尚未完成的，然后把该游戏设为“跳过”。"
+          }
+        }
+      }
+    },
+    "Something new to set up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有新内容需要设置"
+          }
+        }
+      }
+    },
+    "Soon": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即将推出"
+          }
+        }
+      }
+    },
+    "Sort by: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "排序方式：%@"
+          }
+        }
+      }
+    },
+    "Sort games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "排序游戏"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始"
+          }
+        }
+      }
+    },
+    "Start here": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从这里开始"
+          }
+        }
+      }
+    },
+    "Starting the download…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在开始下载…"
+          }
+        }
+      }
+    },
+    "Starting…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在开始…"
+          }
+        }
+      }
+    },
+    "Steam": {},
+    "Steam Cloud and this device have different saves for %@. Open its page and pick the copy to keep.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steam 云与本设备上的 %@ 存档不一致，请打开其页面选择要保留的版本。"
+          }
+        }
+      }
+    },
+    "Steam Workshop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steam 创意工坊"
+          }
+        }
+      }
+    },
+    "Steam client": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steam 客户端"
+          }
+        }
+      }
+    },
+    "Steam hasn't said yet whether these games have a Workshop. Pull down on the Library to refresh it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steam 尚未确认这些游戏是否有创意工坊，在游戏库中下拉即可刷新。"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Step %1$lld of %2$lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %1$lld 步，共 %2$lld 步"
+          }
+        }
+      }
+    },
+    "Step %lld: ": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %lld 步："
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "Stop for this game": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对此游戏停用"
+          }
+        }
+      }
+    },
+    "Stop this download? A game that isn't installed yet loses what has come down so far. An update just stops, and the game stays as it is.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要停止这次下载吗？还没安装完的游戏会丢失目前已下载的内容"
+          }
+        }
+      }
+    },
+    "Stopped": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        }
+      }
+    },
+    "Subscribed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已订阅"
+          }
+        }
+      }
+    },
+    "Summary": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摘要"
+          }
+        }
+      }
+    },
+    "Switch on **Use for JIT** below.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请打开下方的 **用于 JIT**。"
+          }
+        }
+      }
+    },
+    "Sync first": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先同步"
+          }
+        }
+      }
+    },
+    "Tap **Add the shortcut**, then **Add Shortcut** in the Shortcuts app.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先轻点 **添加快捷指令**，再在“快捷指令”App 中轻点 **添加快捷指令**。"
+          }
+        }
+      }
+    },
+    "Tap **Choose pairing file** and select it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点 **选择配对文件** 并选中它。"
+          }
+        }
+      }
+    },
+    "Tap to hold": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点保持"
+          }
+        }
+      }
+    },
+    "Test checks the local connection. Check setup also verifies this %@ with BCD's helper.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“测试”检查本地连接；“检查设置”还会用 BCD 的 helper 验证这台 %@。"
+          }
+        }
+      }
+    },
+    "Text on this control, %@. Change it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此按键上的文字：%@。轻点更改"
+          }
+        }
+      }
+    },
+    "The JIT shortcut takes care of the network for you. When you tap Enable JIT it connects LocalDevVPN, switches Cellular Data off if there's no Wi-Fi, and puts both back, together with any VPN you had on, as soon as the game is running.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JIT 快捷指令会处理网络：轻点“启用 JIT”时连接 LocalDevVPN，无 Wi-Fi 时关闭蜂窝数据；游戏开始运行后恢复原状，包括你原本开启的 VPN。"
+          }
+        }
+      }
+    },
+    "The code wasn't ready or ran out of time.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "验证码还没准备好，或者已经超时。"
+          }
+        }
+      }
+    },
+    "The controls on screen stay until you pick another layout. This can’t be undone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "屏幕上的按键会一直保留，直到你选择另一个布局。此操作无法撤销。"
+          }
+        }
+      }
+    },
+    "The key lets BCD see your itch.io library and download your games. BCD keeps it in this %@'s Keychain, for this device only, and only once itch.io accepts it. Deleting the key on itch.io stops it everywhere.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此密钥让 BCD 查看 itch.io 游戏库并下载游戏。itch.io 接受后，BCD 才会存入这台 %@ 的钥匙串（仅本设备）；在 itch.io 删除密钥即处处失效。"
+          }
+        }
+      }
+    },
+    "The layout editor opens here in the app.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "布局编辑器会在 App 内此处打开。"
+          }
+        }
+      }
+    },
+    "The layouts file could not be read, so nothing is saved to it. It is left as it is.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取布局文件，因此不会保存任何内容。文件保持原样。"
+          }
+        }
+      }
+    },
+    "The on-screen controls are laid out for a device on its side.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "屏幕上的按键按横屏设备布局。"
+          }
+        }
+      }
+    },
+    "The touch controls play as": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触控操作对应的玩家"
+          }
+        }
+      }
+    },
+    "There are no Windows games on this Steam account yet. Refresh reads the account's list again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 Steam 账户还没有 Windows 游戏。轻点“刷新”可重新读取列表。"
+          }
+        }
+      }
+    },
+    "There are no reviewed results for your model.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的机型暂无已审核的结果。"
+          }
+        }
+      }
+    },
+    "There's nothing to set for this game until it's installed.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此游戏未安装前没有可设置的内容。"
+          }
+        }
+      }
+    },
+    "These act as controller 1. The sticks are analog; LT and RT press all the way. A real controller works alongside.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相当于 1 号手柄：摇杆为模拟量，LT/RT 为全行程；真实手柄可同时使用。"
+          }
+        }
+      }
+    },
+    "These controls are not saved in a layout yet. Switching replaces them.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些按键尚未保存到布局中。切换布局会替换它们。"
+          }
+        }
+      }
+    },
+    "This copy can't run games yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此副本还无法运行游戏"
+          }
+        }
+      }
+    },
+    "This game isn't in your library any more": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此游戏已不在你的游戏库中"
+          }
+        }
+      }
+    },
+    "This game's Workshop has no items to show.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此游戏的创意工坊没有可显示的内容。"
+          }
+        }
+      }
+    },
+    "This is the name you sign in to Steam with, which is often not your email address.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录 Steam 时使用的名称，通常不是邮箱地址。"
+          }
+        }
+      }
+    },
+    "This mod is hosted externally or requires manual setup.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此模组托管在外部或需要手动设置。"
+          }
+        }
+      }
+    },
+    "To add a game of your own, copy its folder into BCD › wine › drive_c with the Files app, then choose Add a game.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要添加自己的游戏，用“文件”App 将文件夹复制到 BCD › wine › drive_c，再选择“添加游戏”。"
+          }
+        }
+      }
+    },
+    "To play a Steam game: open it in your library, tap Install, then Play.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "玩 Steam 游戏：在游戏库中打开它，轻点“安装”，再轻点“开始游戏”。"
+          }
+        }
+      }
+    },
+    "Touch controls": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触控操作"
+          }
+        }
+      }
+    },
+    "Touchpad": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触控板"
+          }
+        }
+      }
+    },
+    "Try a shorter title or choose another store.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请尝试更短的标题，或选择其他平台。"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试"
+          }
+        }
+      }
+    },
+    "Try it next start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下次启动时尝试"
+          }
+        }
+      }
+    },
+    "Turn your device on its side": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请将设备横放"
+          }
+        }
+      }
+    },
+    "Turning on JIT…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在启用 JIT…"
+          }
+        }
+      }
+    },
+    "Type in the code BCD shows you. You'll also find it in the banner at the top of the screen and in a notification.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入 BCD 显示的代码；它也会出现在屏幕顶部横幅和通知中。"
+          }
+        }
+      }
+    },
+    "Type this code in Settings when it asks for it:": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当“设置”要求输入时，请输入以下代码："
+          }
+        }
+      }
+    },
+    "Undo what it kept": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销所保留的内容"
+          }
+        }
+      }
+    },
+    "Unpacking and checking the files…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在解压并检查文件…"
+          }
+        }
+      }
+    },
+    "Up to 1 GiB per file and 4 GiB per mod. A folder or ZIP installs as one new folder.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单个文件最大 1 GiB，单个模组最大 4 GiB；文件夹或 ZIP 会作为一个新文件夹安装。"
+          }
+        }
+      }
+    },
+    "Update": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新"
+          }
+        }
+      }
+    },
+    "Update available": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有可用更新"
+          }
+        }
+      }
+    },
+    "Use default bar color": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用默认栏颜色"
+          }
+        }
+      }
+    },
+    "Use for JIT": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于 JIT"
+          }
+        }
+      }
+    },
+    "Use up and down to choose a channel, and left and right to adjust it. Press B to finish.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用上下键选择频道，左右键调整。按 B 完成。"
+          }
+        }
+      }
+    },
+    "Version %@ (%@) · Beta": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Version %1$@ (%2$@) · Beta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本 %1$@（%2$@）· Beta"
+          }
+        }
+      }
+    },
+    "View on Steam": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Steam 中查看"
+          }
+        }
+      }
+    },
+    "WINEDLLOVERRIDES: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WINEDLLOVERRIDES：%@"
+          }
+        }
+      }
+    },
+    "Waiting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待中"
+          }
+        }
+      }
+    },
+    "Want to change something? Run this setup again from Settings › JIT or Settings › Steam.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "想改设置？从“设置 › JIT”或“设置 › Steam”重新运行此设置。"
+          }
+        }
+      }
+    },
+    "When a game starts through BCD Dock, BCD passes this sign-in to Valve's own Steam client, so Steam can check that the game is yours.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过 BCD Dock 启动游戏时，BCD 会把此登录信息交给 Valve 的 Steam 客户端，由 Steam 确认游戏是否为你所有。"
+          }
+        }
+      }
+    },
+    "Windows games are made of x86 code that BCD translates while they run, and iOS only allows that with JIT. Choose how this %@ will get it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windows 游戏由 x86 代码构成，BCD 会在运行时转译，而 iOS 只有开启 JIT 后才允许这样做。请选择这台 %@ 获取 JIT 的方式。"
+          }
+        }
+      }
+    },
+    "With your Steam account connected, BCD starts your Steam games as you.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接 Steam 账户后，BCD 会以你的身份启动 Steam 游戏。"
+          }
+        }
+      }
+    },
+    "XInput is off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "XInput 已关闭"
+          }
+        }
+      }
+    },
+    "XInput is on": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "XInput 已开启"
+          }
+        }
+      }
+    },
+    "You can leave this page; the download carries on.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以离开此页面，下载会继续。"
+          }
+        }
+      }
+    },
+    "You can leave this page; the download carries on. Cancel keeps what is already here for the next try.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以离开此页面，下载会继续。“取消”会保留已下载的部分，供下次重试。"
+          }
+        }
+      }
+    },
+    "You have the newest BCD.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的 BCD 已是最新版。"
+          }
+        }
+      }
+    },
+    "Your Steam games show up here, and BCD installs them itself.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的 Steam 游戏会显示在这里，由 BCD 自行安装。"
+          }
+        }
+      }
+    },
+    "Your library shows every game you own, installed or not.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏库会显示你拥有的所有游戏，无论是否已安装。"
+          }
+        }
+      }
+    },
+    "Your library, your colors.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的游戏库，你的配色。"
+          }
+        }
+      }
+    },
+    "Your message": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的消息"
+          }
+        }
+      }
+    },
+    "Your password goes to Steam alone. BCD never stores it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的密码只会发送给 Steam，BCD 从不保存。"
+          }
+        }
+      }
+    },
+    "Your password goes to Steam and nowhere else; BCD never saves it. Once you're in, BCD keeps Steam's sign-in token in this %@'s Keychain until you sign out.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的密码只会发送给 Steam，不会发往别处；BCD 从不保存。登录后，BCD 会把 Steam 的登录令牌保存在这台 %@ 的钥匙串中，直到你退出登录。"
+          }
+        }
+      }
+    },
+    "Your subscriptions weren't read yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未读取你的订阅。"
+          }
+        }
+      }
+    },
+    "Z to A": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z 到 A"
+          }
+        }
+      }
+    },
+    "and %lld more": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以及另外 %lld 个"
+          }
+        }
+      }
+    },
+    "changed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已修改"
+          }
+        }
+      }
+    },
+    "itch.io account": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "itch.io 账户"
+          }
+        }
+      }
+    },
+    "of %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共 %@"
+          }
+        }
+      }
+    },
+    "on the external drive": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在外置驱动器上"
+          }
+        }
+      }
+    },
+    "set": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已设置"
+          }
+        }
+      }
+    },
+    "standard %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准 %@"
+          }
+        }
+      }
+    },
+    "… and %lld more files": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "… 以及另外 %lld 个文件"
+          }
+        }
+      }
+    },
+    "‹ Keys": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‹ 按键"
+          }
+        }
+      }
+    },
+    "◀ ▶": {}
+  },
+  "version": "1.0"
+}
