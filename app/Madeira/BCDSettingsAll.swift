@@ -255,9 +255,9 @@ struct BCDConfigRow: View {
 
     private var words: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(BCDStyle.label(layout == .pad ? 16 : 14.5)).fixedSize(horizontal: false, vertical: true)
+            Text(LocalizedStringKey(title)).font(BCDStyle.label(layout == .pad ? 16 : 14.5)).fixedSize(horizontal: false, vertical: true)
             if !entry.note.isEmpty {
-                Text(BCDSettingsText.scrub(entry.note)).font(BCDStyle.body(layout == .pad ? 13.5 : 12)).foregroundStyle(BCDStyle.textSoft)
+                Text(LocalizedStringKey(BCDSettingsText.scrub(entry.note))).font(BCDStyle.body(layout == .pad ? 13.5 : 12)).foregroundStyle(BCDStyle.textSoft)
                     .fixedSize(horizontal: false, vertical: true)
             }
             HStack(spacing: 8) {
@@ -303,13 +303,13 @@ struct BCDConfigRow: View {
         return Menu {
             ForEach(list, id: \.self) { choice in
                 Button { choose(choice.value) } label: {
-                    if choice.value == current { Label(choice.label, systemImage: "checkmark") } else { Text(choice.label) }
+                    if choice.value == current { Label(LocalizedStringKey(choice.label), systemImage: "checkmark") } else { Text(LocalizedStringKey(choice.label)) }
                 }
             }
         } label: {
             frame {
                 words
-                Text(shown).font(BCDStyle.label(14)).foregroundStyle(BCDStyle.lavender)
+                Text(LocalizedStringKey(shown)).font(BCDStyle.label(14)).foregroundStyle(BCDStyle.lavender)
                     .multilineTextAlignment(.trailing).lineLimit(2)
                     .frame(maxWidth: layout == .phonePortrait ? 120 : 200, alignment: .trailing)
             }
@@ -332,7 +332,7 @@ struct BCDConfigRow: View {
     private var fieldRow: some View {
         frame {
             words
-            TextField(entry.defaultValue.isEmpty ? "Standard" : BCDSettingsText.scrub(entry.defaultValue), text: $draft)
+            TextField(LocalizedStringKey(entry.defaultValue.isEmpty ? "Standard" : BCDSettingsText.scrub(entry.defaultValue)), text: $draft)
                 .font(.system(size: 14, design: .monospaced)).foregroundStyle(BCDStyle.lavender)
                 .multilineTextAlignment(.trailing)
                 .keyboardType(entry.kind == .number ? .numbersAndPunctuation : .default)
