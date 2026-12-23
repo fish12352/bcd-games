@@ -102,7 +102,9 @@ struct BCDSteamSignInSheet: View {
                                       lanAvailable: SteamOwnedLibrary.enabled, lanOn: SteamLANSetting.enabled, lanHost: SteamLANSetting.host,
                                       // Steam Friends (BCD Dock): offered once signed in; SteamOnlineStatus.offline is "Off", the default.
                                       friendsAvailable: model.accountName != nil,
-                                      friendsStatus: BCDSteamFriends.Status(rawValue: SteamOnlineStatus.current.rawValue) ?? .off)
+                                      friendsStatus: BCDSteamFriends.Status(rawValue: SteamOnlineStatus.current.rawValue) ?? .off,
+                                      downloadCellAvailable: SteamOwnedLibrary.enabled,
+                                      downloadCell: BCDSteamDownloadCell.current)
         if account != steam { steam = account }
         let progress = BCDSteamSignIn(busy: model.signInBusy, steamGuard: model.guardPrompt.map(Self.steamGuard),
                                       qrImage: model.qrImage, qrLink: model.qrLink, error: model.signInError)
@@ -152,6 +154,13 @@ struct BCDSteamSignInSheet: View {
     func setFriendsStatus(_ status: BCDSteamFriends.Status) {
         SteamOnlineStatus.current = SteamOnlineStatus(rawValue: status.rawValue) ?? .offline
         SteamLog.event("[dock-friends] setting \(status == .off ? "off" : "on")")
+        read()
+    }
+
+    /// Steam download region: the content-server cell override in bcd.cfg. Automatic removes the line.
+    func setDownloadCell(_ cell: BCDSteamDownloadCell) {
+        MadeiraConfig.set("env.MADEIRA_STEAM_CELL_ID", cell.cellID.map { String($0) })
+        SteamLog.event("[steam-download] cell=\(cell.rawValue)")
         read()
     }
     func runSetup() { OnboardingModel.shared.rerun() }

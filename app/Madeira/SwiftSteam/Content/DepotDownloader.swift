@@ -1325,7 +1325,10 @@ final class DepotDownloader {
     func contentServers(appID: UInt32) async throws -> [String] {
         var hosts: [String] = []
         do {
-            guard let url = URL(string: "https://api.steampowered.com/IContentServerDirectoryService/GetServersForSteamPipe/v1/?cell_id=\(session.cellID)&max_servers=20") else {
+            let override = SteamSignIn.setting("MADEIRA_STEAM_CELL_ID").flatMap { UInt32($0.trimmingCharacters(in: .whitespaces)) }
+            let cellID = override ?? session.cellID
+            if let override { SteamLog.event("[steam-cdn] cell override=\(override)") }
+            guard let url = URL(string: "https://api.steampowered.com/IContentServerDirectoryService/GetServersForSteamPipe/v1/?cell_id=\(cellID)&max_servers=20") else {
                 throw SteamError.chunkDownloadFailed("Bad content directory URL")
             }
             let (data, response) = try await Self.http.data(from: url)

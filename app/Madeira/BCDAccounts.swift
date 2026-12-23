@@ -35,6 +35,35 @@ struct BCDSteamAccount: Equatable {
     /// Steam Friends for games started through BCD Dock can be chosen in this copy (signed in), and the status chosen (off until one is).
     var friendsAvailable = false
     var friendsStatus = BCDSteamFriends.Status.off
+    /// Steam download-region override (content server cell_id); automatic follows Steam's logon response.
+    var downloadCellAvailable = false
+    var downloadCell = BCDSteamDownloadCell.automatic
+}
+
+/// Settings › Accounts › Steam › Download region: an optional content-server `cell_id` override. Steam's
+/// directory can return only plain-HTTP hosts on some networks; choosing a cell that offers HTTPS hosts avoids
+/// ATS blocking those downloads. Only the download directory request is affected; sign-in and the Steam client are unchanged.
+enum BCDSteamDownloadCell: String, CaseIterable, Identifiable {
+    case automatic = "auto"
+    case hongKong = "47"
+    case tokyo = "32"
+    case losAngeles = "64"
+    var id: String { rawValue }
+    var cellID: UInt32? { self == .automatic ? nil : UInt32(rawValue) }
+    var title: String {
+        switch self {
+        case .automatic: return "Auto"
+        case .hongKong: return "Hong Kong"
+        case .tokyo: return "Tokyo"
+        case .losAngeles: return "Los Angeles"
+        }
+    }
+    static let heading = "Steam download region"
+    static let note = "Some networks get only plain-HTTP Steam content servers, which iOS blocks. Choose a region that returns HTTPS servers; Hong Kong is tested. Applies to the next download."
+    static var current: BCDSteamDownloadCell {
+        guard let raw = SteamSignIn.setting("MADEIRA_STEAM_CELL_ID"), let cell = Self(rawValue: raw) else { return .automatic }
+        return cell
+    }
 }
 
 /// Settings › Accounts › Steam › Steam Friends: the choices and the words. Off is the default and leaves a game's start exactly as it was;
@@ -133,6 +162,8 @@ struct BCDSteamSignIn: Equatable {
     func setLANHost(_ address: String)
     /// Steam Friends for games started through BCD Dock: off, or the status to sign in to Friends with.
     func setFriendsStatus(_ status: BCDSteamFriends.Status)
+    /// Steam download region: the content-server cell override, or automatic.
+    func setDownloadCell(_ cell: BCDSteamDownloadCell)
     func runSetup()
     /// GOG's account: `name` nil while signed out, `available` false when this copy has no GOG.
     var gogAccount: BCDAccount { get }
@@ -156,6 +187,7 @@ struct BCDSteamSignIn: Equatable {
 extension BCDAccountsBackend {
     /// A copy without Steam Friends (the preview app) leaves `friendsAvailable` false and is never asked.
     func setFriendsStatus(_ status: BCDSteamFriends.Status) {}
+    func setDownloadCell(_ cell: BCDSteamDownloadCell) {}
     var extraStoreCards: AnyView { AnyView(EmptyView()) }
     var extraStoreKey: String { "" }
     func closeExtraStoreQuestion() -> Bool { false }
@@ -289,6 +321,7 @@ struct BCDAccountsSection<Backend: BCDAccountsBackend>: View {
                 BCDSectionKit.SwitchRow(title: "Steam Cloud saves", detail: cloudDetail(steam), isOn: steam.cloudOn,
                                         id: Self.prefix + "steam.cloud") { backend.setCloud($0) }
             }
+            if steam.available && steam.downloadCellAvailable { downloadCellRows(steam) }
             if steam.available && steam.lanAvailable { lanRows(steam) }
             if steam.available && steam.friendsAvailable { friendsRows(steam) }
             if steam.setupAvailable {
@@ -296,6 +329,15 @@ struct BCDAccountsSection<Backend: BCDAccountsBackend>: View {
                                            id: Self.prefix + "setup") { backend.runSetup() }
             }
         }
+    }
+
+    /// Steam download region: a cell override for the content-server directory.
+    @ViewBuilder private func downloadCellRows(_ steam: BCDSteamAccount) -> some View {
+        Divider().overlay(BCDStyle.stroke)
+        Text(LocalizedStringKey(BCDSteamDownloadCell.heading)).bcdFont(.label, 16).foregroundStyle(BCDStyle.text)
+        BCDSectionKit.Segments(options: BCDSteamDownloadCell.allCases.map { (value: $0, title: $0.title) },
+                               selected: steam.downloadCell, idPrefix: Self.prefix + "steam.cell.") { backend.setDownloadCell($0) }
+        BCDSectionKit.Note(text: BCDSteamDownloadCell.note, symbol: "globe")
     }
 
     /// Downloads from a PC on this network: the switch, with what it does to the Steam account under it; once on, the PC's address and what the
