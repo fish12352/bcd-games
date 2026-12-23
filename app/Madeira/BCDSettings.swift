@@ -63,13 +63,13 @@ import UniformTypeIdentifiers
 /// A question over Settings: its choices, then Cancel.
 struct BCDSettingsConfirm: Identifiable {
     struct Choice {
-        var title: String
+        var title: LocalizedStringKey
         var destructive = false
         var run: () -> Void
     }
     let id = UUID()
-    var title: String
-    var message: String
+    var title: LocalizedStringKey
+    var message: LocalizedStringKey?
     var choices: [Choice]
     var focusCancel = false
 }
@@ -476,28 +476,28 @@ struct BCDSettingsReading: Identifiable {
             // A page with controls of its own (coveredLayer): A runs the one under the ring.
             list = (coveredLayer == nil ? [] : [(BCDHint(button: .a, title: "Select"), {})]) + [(BCDHint(button: .b, title: "Done"), covered)]
         } else if confirm != nil {
-            list = [(BCDHint(button: .a, title: "Choose"), {}),
-                    (BCDHint(button: .b, title: "Cancel"), { [weak self] in self?.back() })]
+            list = [(BCDHint(button: .a, title: String(localized: "Choose")), {}),
+                    (BCDHint(button: .b, title: String(localized: "Cancel")), { [weak self] in self?.back() })]
         } else if reading != nil {
-            list = [(BCDHint(button: .b, title: "Close"), { [weak self] in self?.back() })]
+            list = [(BCDHint(button: .b, title: String(localized: "Close")), { [weak self] in self?.back() })]
         } else {
             let onList = id.flatMap(BCDSettingsID.listSection) != nil
-            list.append((BCDHint(button: .a, title: onList ? "Open" : steps(id) ? "Next" : "Choose"), { [weak self] in
+            list.append((BCDHint(button: .a, title: onList ? String(localized: "Open") : steps(id) ? String(localized: "Next") : String(localized: "Choose")), { [weak self] in
                 // A native List may not have materialized the newly selected sidebar row yet.
                 guard let self, self.retainsDetail, let id = self.focus?.focused,
                       let section = BCDSettingsID.listSection(id) else { return }
                 self.open(section)
             }))
             if let id, resetters[id] != nil {
-                list.append((BCDHint(button: .y, title: "Default"), { [weak self] in self?.resetFocused() }))
+                list.append((BCDHint(button: .y, title: String(localized: "Default")), { [weak self] in self?.resetFocused() }))
             }
-            list.append((BCDHint(button: .b, title: navigator.back(from: id) == .close ? "Close" : "Back"),
+            list.append((BCDHint(button: .b, title: navigator.back(from: id) == .close ? String(localized: "Close") : String(localized: "Back")),
                          { [weak self] in self?.back() }))
-            list.append((BCDHint(button: .menu, title: "Close"), { [weak self] in self?.close() }))
+            list.append((BCDHint(button: .menu, title: String(localized: "Close")), { [weak self] in self?.close() }))
         }
         if covered == nil && confirm == nil && reading == nil, let tabCycle {
-            list.append((BCDHint(button: .leftShoulder, title: "Previous tab"), { tabCycle(-1) }))
-            list.append((BCDHint(button: .rightShoulder, title: "Next tab"), { tabCycle(1) }))
+            list.append((BCDHint(button: .leftShoulder, title: String(localized: "Previous tab")), { tabCycle(-1) }))
+            list.append((BCDHint(button: .rightShoulder, title: String(localized: "Next tab")), { tabCycle(1) }))
         }
         focus.setHandlers(list)
     }
@@ -617,7 +617,7 @@ struct BCDSettingsRoot: View {
                     .font(.system(size: layout == .pad ? 16 : 14, weight: .semibold))
                     .foregroundStyle(chosen ? AnyShapeStyle(BCDStyle.glow) : AnyShapeStyle(BCDStyle.textSoft))
                     .frame(width: 22)
-                Text(section.title)
+                Text(section.localizedTitle)
                     .font(BCDStyle.label(layout == .pad ? 16 : 14))
                     .foregroundStyle(chosen ? BCDStyle.text : BCDStyle.textSoft)
                     .lineLimit(1).minimumScaleFactor(0.8)
@@ -697,8 +697,8 @@ struct BCDSettingsRoot: View {
                     .frame(width: 40, height: 40)
                     .background(BCDInterfaceDesign.isEdition ? Color.clear : BCDStyle.surfaceRaised, in: RoundedRectangle(cornerRadius: 11, style: .continuous))
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(section.title).font(BCDStyle.heading(17))
-                    Text(section.summary).font(BCDStyle.body(13)).foregroundStyle(BCDStyle.textSoft)
+                    Text(section.localizedTitle).font(BCDStyle.heading(17))
+                    Text(section.localizedSummary).font(BCDStyle.body(13)).foregroundStyle(BCDStyle.textSoft)
                         .lineLimit(BCDInterfaceDesign.isEdition ? nil : 1).fixedSize(horizontal: false, vertical: true)
                         .minimumScaleFactor(0.9)
                 }
@@ -796,8 +796,8 @@ struct BCDSettingsDetail: View {
             ScrollView(.vertical, showsIndicators: false) {
                 VStack(alignment: .leading, spacing: layout == .pad ? 22 : 16) {
                     VStack(alignment: .leading, spacing: 3) {
-                        Text(section.title).font(BCDStyle.title(layout == .pad ? 32 : 24))
-                        Text(section.summary).font(BCDStyle.body(layout == .pad ? 16 : 14)).foregroundStyle(BCDStyle.textSoft)
+                        Text(section.localizedTitle).font(BCDStyle.title(layout == .pad ? 32 : 24))
+                        Text(section.localizedSummary).font(BCDStyle.body(layout == .pad ? 16 : 14)).foregroundStyle(BCDStyle.textSoft)
                     }
                     .accessibilityElement(children: .combine)
                     .accessibilityAddTraits(.isHeader)
@@ -958,8 +958,8 @@ private struct BCDSettingsControl: ViewModifier {
 
 /// A group of rows on one card, a heading in small capitals over it and a note under it.
 struct BCDSettingsGroup<Content: View>: View {
-    var title: String? = nil
-    var footer: String? = nil
+    var title: LocalizedStringKey? = nil
+    var footer: LocalizedStringKey? = nil
     @ViewBuilder var content: Content
     @Environment(\.bcdLayout) private var layout
 
@@ -997,8 +997,8 @@ struct BCDSettingsSeparator: View {
 
 /// A row's words on the left (title, and a note under it) and its control on the right.
 struct BCDSettingsRowLabel<Trailing: View>: View {
-    let title: String
-    var note: String? = nil
+    let title: LocalizedStringKey
+    var note: LocalizedStringKey? = nil
     var enabled = true
     var titleColor: Color = BCDStyle.text
     @ViewBuilder var trailing: Trailing
@@ -1009,7 +1009,7 @@ struct BCDSettingsRowLabel<Trailing: View>: View {
             VStack(alignment: .leading, spacing: 3) {
                 Text(title).font(BCDStyle.label(layout == .pad ? 17 : 15)).foregroundStyle(titleColor)
                     .fixedSize(horizontal: false, vertical: true)
-                if let note, !note.isEmpty {
+                if let note {
                     Text(note).font(BCDStyle.body(layout == .pad ? 14 : 12.5)).foregroundStyle(BCDStyle.textSoft)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -1028,8 +1028,8 @@ struct BCDSettingsRowLabel<Trailing: View>: View {
 /// A switch: A or a tap flips it.
 struct BCDSettingsToggleRow: View {
     let id: String
-    let title: String
-    var note: String? = nil
+    let title: LocalizedStringKey
+    var note: LocalizedStringKey? = nil
     let isOn: Bool
     var enabled = true
     let set: (Bool) -> Void
@@ -1041,7 +1041,7 @@ struct BCDSettingsToggleRow: View {
         .buttonStyle(.plain)
         .disabled(!enabled)
         .bcdSettingsControl(id, token: "\(isOn)|\(enabled)", action: flip)
-        .accessibilityValue(isOn ? "On" : "Off")
+        .accessibilityValue(isOn ? LocalizedStringKey("On") : LocalizedStringKey("Off"))
     }
 
     private func flip() { if enabled { set(!isOn) } }
@@ -1071,8 +1071,8 @@ struct BCDSettingsChoice: Hashable {
 /// A value from a fixed list: left and right step it, A moves on to the next, a tap lists them.
 struct BCDSettingsValueRow: View {
     let id: String
-    let title: String
-    var note: String? = nil
+    let title: LocalizedStringKey
+    var note: LocalizedStringKey? = nil
     let choices: [BCDSettingsChoice]
     let value: String
     var enabled = true
@@ -1081,13 +1081,20 @@ struct BCDSettingsValueRow: View {
     @Environment(\.bcdLayout) private var layout
 
     private var index: Int? { choices.firstIndex { $0.value == value } }
-    private var shown: String { index.map { choices[$0].label } ?? (value.isEmpty ? "Default" : value) }
+    private var shown: LocalizedStringKey {
+        if let index { return LocalizedStringKey(choices[index].label) }
+        return value.isEmpty ? "Default" : LocalizedStringKey(value)
+    }
 
     var body: some View {
         Menu {
             ForEach(choices, id: \.self) { choice in
                 Button { set(choice.value) } label: {
-                    if choice.value == value { Label(choice.label, systemImage: "checkmark") } else { Text(choice.label) }
+                    if choice.value == value {
+                        Label(LocalizedStringKey(choice.label), systemImage: "checkmark")
+                    } else {
+                        Text(LocalizedStringKey(choice.label))
+                    }
                 }
             }
         } label: {
@@ -1140,8 +1147,8 @@ struct BCDSettingsValueRow: View {
 /// A row that does something: opens a page, starts a download, clears a cache.
 struct BCDSettingsActionRow: View {
     let id: String
-    let title: String
-    var note: String? = nil
+    let title: LocalizedStringKey
+    var note: LocalizedStringKey? = nil
     var detail: String? = nil
     var symbol: String? = "chevron.right"
     var destructive = false
@@ -1175,8 +1182,8 @@ struct BCDSettingsActionRow: View {
 
 /// A fact, not a control: a title and note on the left, the value on the right.
 struct BCDSettingsInfoRow: View {
-    let title: String
-    var note: String? = nil
+    let title: LocalizedStringKey
+    var note: LocalizedStringKey? = nil
     let value: String
     var valueColor: Color = BCDStyle.textSoft
     @Environment(\.bcdLayout) private var layout
@@ -1192,7 +1199,7 @@ struct BCDSettingsInfoRow: View {
 
 /// A short line in amber: a change that waits for BCD's next start, say.
 struct BCDSettingsNotice: View {
-    let text: String
+    let text: LocalizedStringKey
     var symbol = "arrow.clockwise.circle.fill"
     var color = BCDSettingsColor.amber
     @Environment(\.bcdLayout) private var layout
@@ -1210,7 +1217,7 @@ enum BCDSettingsColor {
 }
 
 /// What Settings says about a change that applies from BCD's next start.
-let bcdSettingsRestartNote = "Applies after BCD restarts: close it in the app switcher, then open it again."
+let bcdSettingsRestartNote: LocalizedStringKey = "Applies after BCD restarts: close it in the app switcher, then open it again."
 
 // MARK: - A question over Settings
 
@@ -1226,8 +1233,8 @@ struct BCDSettingsConfirmView: View {
             VStack(alignment: .leading, spacing: 14) {
                 Text(question.title).font(BCDStyle.heading(layout == .pad ? 22 : 19))
                     .fixedSize(horizontal: false, vertical: true)
-                if !question.message.isEmpty {
-                    Text(question.message).font(BCDStyle.body(layout == .pad ? 16 : 14)).foregroundStyle(BCDStyle.textSoft)
+                if let message = question.message {
+                    Text(message).font(BCDStyle.body(layout == .pad ? 16 : 14)).foregroundStyle(BCDStyle.textSoft)
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 VStack(spacing: 8) {
@@ -1248,7 +1255,7 @@ struct BCDSettingsConfirmView: View {
         .accessibilityAddTraits(.isModal)
     }
 
-    private func button(_ title: String, index: Int, destructive: Bool) -> some View {
+    private func button(_ title: LocalizedStringKey, index: Int, destructive: Bool) -> some View {
         let cancel = index == question.choices.count
         let answer = { model.answer(cancel ? nil : index) }
         return Button(action: answer) {
@@ -1310,7 +1317,7 @@ struct BCDSettingsReaderView: View {
     }
 }
 
-private func arcadeDirectoryTitle(_ section: BCDSettingsSection) -> String? {
+private func arcadeDirectoryTitle(_ section: BCDSettingsSection) -> LocalizedStringKey? {
     guard BCDInterfaceDesign.isEdition else { return nil }
     return switch section {
     case .accounts: "Library & launch"
@@ -1322,8 +1329,8 @@ private func arcadeDirectoryTitle(_ section: BCDSettingsSection) -> String? {
     }
 }
 
-private func arcadeDirectoryHeading(_ title: String) -> some View {
-    Text(title.uppercased()).tracking(1.1).font(BCDEdition.caption(10))
+private func arcadeDirectoryHeading(_ title: LocalizedStringKey) -> some View {
+    Text(title).textCase(.uppercase).tracking(1.1).font(BCDEdition.caption(10))
         .foregroundStyle(BCDEdition.blue)
         .padding(.horizontal, 9).padding(.top, 12).padding(.bottom, 4)
         .frame(maxWidth: .infinity, alignment: .leading).accessibilityAddTraits(.isHeader)
@@ -1433,7 +1440,7 @@ struct BCDDuoSettingsRoot: View {
                     }
                     // Route touch through the same model action as controller selection.
                     Button { model.open(section) } label: {
-                        let label = Label(section.title, systemImage: section.symbol)
+                        let label = Label(section.localizedTitle, systemImage: section.symbol)
                             .font(.body).frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                             .contentShape(Rectangle())
                         if BCDInterfaceDesign.isEdition && selection(mode: mode).wrappedValue == section {
@@ -1477,7 +1484,7 @@ struct BCDDuoSettingsRoot: View {
     private func detail(mode: BCDSettingsNavigator.Mode) -> some View {
         BCDSettingsDetail(section: model.selected)
             .background { BCDBackdrop() }
-            .navigationTitle(model.selected.title)
+            .navigationTitle(model.selected.localizedTitle)
             .navigationBarTitleDisplayMode(.inline)
             .navigationBarBackButtonHidden(mode == .stacked)
             .toolbar {

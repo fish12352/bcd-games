@@ -147,7 +147,7 @@ struct BCDRecommendedSettings: View {
                 .fixedSize(horizontal: false, vertical: true).padding(.horizontal, 4)
             LazyVStack(alignment: .leading, spacing: 0) {
                 ForEach(groups) { group in
-                    BCDEyebrow(text: group.title).padding(.leading, 4).padding(.top, 14).padding(.bottom, 8)
+                    BCDEyebrow(text: LocalizedStringKey(group.title)).padding(.leading, 4).padding(.top, 14).padding(.bottom, 8)
                     ForEach(Array(group.rules.enumerated()), id: \.element) { index, position in
                         let rule = catalog.rules[position]
                         BCDRecommendedRow(rule: rule, stores: catalog.stores(at: position), availability: catalog.availability(rule),
@@ -295,7 +295,7 @@ private struct RuleDetail: View {
             BCDSettingsGroup(title: "This rule") {
                 BCDSettingsInfoRow(title: "Rule id", value: rule.id)
                 BCDSettingsInfoRow(title: "Rule version", value: "\(rule.version)")
-                BCDSettingsInfoRow(title: "This build", note: info.buildFilteredOnly ? nil : catalog.availability(rule).words,
+                BCDSettingsInfoRow(title: "This build", note: (info.buildFilteredOnly ? nil : catalog.availability(rule).words).map { LocalizedStringKey($0) },
                                    value: catalog.availability(rule).thisBuildHasIt ? "Has it" : "Not yet")
                 BCDSettingsInfoRow(title: "Lines this build writes",
                                    note: "On this device. A line for other builds writes nothing, and neither does a rule this build does not know.",
@@ -313,14 +313,14 @@ private struct RuleDetail: View {
             if !rule.switches.isEmpty {
                 BCDSettingsGroup(title: "Switches", footer: "Kept on the game's page, next to its config; Reset to Recommended sets them with the lines.") {
                     ForEach(Array(rule.switches.enumerated()), id: \.offset) { _, item in
-                        BCDSettingsInfoRow(title: item.label, value: item.value)
+                        BCDSettingsInfoRow(title: LocalizedStringKey(item.label), value: item.value)
                     }
                 }
             }
             linesGroup
             if !rule.smallRAMLines.isEmpty { smallRAMGroup }
             if !rule.notes.isEmpty { notesGroup }
-            BCDSettingsGroup(title: "The list in use", footer: info.buildFilteredOnly ? BCDRecommendedWords.buildFilteredNote : nil) {
+            BCDSettingsGroup(title: "The list in use", footer: info.buildFilteredOnly ? LocalizedStringKey(BCDRecommendedWords.buildFilteredNote) : nil) {
                 BCDSettingsInfoRow(title: "List version", value: "\(info.version)")
                 BCDSettingsInfoRow(title: "Made on", value: info.generated)
                 BCDSettingsInfoRow(title: "Source", value: info.sourceWords)
@@ -376,9 +376,9 @@ private struct RuleDetail: View {
     private var linesGroup: some View {
         let rows = catalog.lineRows(rule)
         let limited = rule.lines.filter { $0.minBuild != nil || $0.maxBuild != nil }.count
-        return BCDSettingsGroup(title: "Config lines (\(rule.settingLines.count))",
-                                footer: (limited > 0 ? "\(BCDRecommendedWords.count(limited, "line")) for some builds only; each says whether this build has it. " : "")
-                                    + "Choose a line to copy it.") {
+        return BCDSettingsGroup(title: LocalizedStringKey("Config lines (\(rule.settingLines.count))"),
+                                footer: LocalizedStringKey((limited > 0 ? "\(BCDRecommendedWords.count(limited, "line")) for some builds only; each says whether this build has it. " : "")
+                                    + "Choose a line to copy it.")) {
             ForEach(Array(rows.enumerated()), id: \.offset) { index, row in
                 lineRow(row.line, row.availability, id: "line.\(index)")
             }
@@ -388,7 +388,7 @@ private struct RuleDetail: View {
     private var smallRAMGroup: some View {
         let rows = catalog.smallRAMRows(rule)
         return BCDSettingsGroup(title: "Only on a device with little RAM",
-                                footer: BCDRecommendedWords.smallRAMWords(thisDevice: catalog.info.smallRAMDevice)) {
+                                footer: LocalizedStringKey(BCDRecommendedWords.smallRAMWords(thisDevice: catalog.info.smallRAMDevice))) {
             ForEach(Array(rows.enumerated()), id: \.offset) { index, row in
                 lineRow(row.line, row.availability, id: "small.\(index)")
             }
@@ -441,7 +441,7 @@ private struct RuleDetail: View {
     private var notesGroup: some View {
         BCDSettingsGroup(title: "Notes", footer: "Why the lines are what they are, from the people who tested them.") {
             BCDSettingsActionRow(id: control("notes"), title: "Read the notes",
-                                 note: BCDRecommendedWords.count(rule.notes.count, "note") + " for this rule",
+                                 note: LocalizedStringKey(BCDRecommendedWords.count(rule.notes.count, "note") + " for this rule"),
                                  symbol: "text.alignleft") {
                 model.read(BCDSettingsText.scrub(rule.displayTitle), text: BCDSettingsText.scrub(rule.notes.joined(separator: "\n\n")))
             }

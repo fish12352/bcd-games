@@ -147,7 +147,7 @@ struct BCDInGameMenu: View {
                 .accessibilityLabel("Back")
             }
             VStack(alignment: .leading, spacing: 3) {
-                BCDEyebrow(text: pages.isEmpty || asking != nil ? source.subtitle : source.title)
+                BCDEyebrow(text: LocalizedStringKey(pages.isEmpty || asking != nil ? source.subtitle : source.title))
                 Text(pageTitle)
                     .font(BCDStyle.heading(pad ? 23 : 20)).lineLimit(2).minimumScaleFactor(0.85)
                     .fixedSize(horizontal: false, vertical: true)
@@ -215,7 +215,7 @@ struct BCDInGameMenu: View {
 
     private func section(_ section: BCDMenuSection) -> some View {
         VStack(alignment: .leading, spacing: 7) {
-            if let title = section.title { BCDEyebrow(text: title).padding(.leading, 4) }
+            if let title = section.title { BCDEyebrow(text: LocalizedStringKey(title)).padding(.leading, 4) }
             let card = section.rows.filter { !isLoose($0) }
             ForEach(section.rows.filter(isLoose)) { row($0) }
             if !card.isEmpty {

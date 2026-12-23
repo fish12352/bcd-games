@@ -640,7 +640,7 @@ struct BCDTouchInspector: View {
 
     private func section(_ title: String, _ choices: [(String, BCDTouchAction)], wide: Bool = false) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            BCDEyebrow(text: title)
+            BCDEyebrow(text: LocalizedStringKey(title))
             grid(choices, wide: wide) { label, action in
                 chip(label, on: item.action == action) { actions.setAction(item.id, action) }
             }

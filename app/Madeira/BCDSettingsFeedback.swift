@@ -147,8 +147,8 @@ struct BCDFeedbackSettings<Backend: BCDFeedbackBackend>: View {
             if !backend.sent.isEmpty {
                 BCDSettingsGroup(title: "Sent", footer: "Choose a code to copy it.") {
                     ForEach(backend.sent.prefix(5)) { item in
-                        BCDSettingsActionRow(id: BCDSettingsID.control(.feedback, "sent.\(item.code)"), title: item.code,
-                                             note: sentNote(item), detail: copied == item.code ? "Copied" : nil,
+                        BCDSettingsActionRow(id: BCDSettingsID.control(.feedback, "sent.\(item.code)"), title: LocalizedStringKey(item.code),
+                                             note: LocalizedStringKey(sentNote(item)), detail: copied == item.code ? "Copied" : nil,
                                              symbol: "doc.on.doc") {
                             backend.copy(item.code)
                             copied = item.code
@@ -258,8 +258,8 @@ struct BCDFeedbackSettings<Backend: BCDFeedbackBackend>: View {
         let log = backend.newestLog
         let on = log != nil && draft.attachLog
         let shown = log.map { BCDFeedbackAttach.Shown(name: $0.name, when: BCDFormat.dateTime($0.date), size: BCDFormat.bytes($0.bytes), hasGame: $0.hasGame) }
-        return BCDSettingsToggleRow(id: BCDSettingsID.control(.feedback, "log"), title: BCDFeedbackAttach.title,
-                                    note: BCDFeedbackAttach.note(isBug: draft.kind == .bug, on: on, log: shown),
+        return BCDSettingsToggleRow(id: BCDSettingsID.control(.feedback, "log"), title: LocalizedStringKey(BCDFeedbackAttach.title),
+                                    note: LocalizedStringKey(BCDFeedbackAttach.note(isBug: draft.kind == .bug, on: on, log: shown)),
                                     isOn: on, enabled: log != nil && !sending) { draft.attachLog = $0 }
     }
 

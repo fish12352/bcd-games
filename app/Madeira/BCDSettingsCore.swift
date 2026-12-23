@@ -64,6 +64,52 @@ enum BCDSettingsSection: String, CaseIterable, Identifiable {
         }
     }
 
+    var localizedTitle: String {
+        switch self {
+        case .accounts: return String(localized: "Accounts")
+        case .jit: return String(localized: "JIT")
+        case .dock: return String(localized: "BCD Dock")
+        case .memory: return String(localized: "Memory & performance")
+        case .graphics: return String(localized: "Graphics")
+        case .appearance: return String(localized: "Appearance")
+        case .controls: return String(localized: "Controls")
+        case .storage: return String(localized: "Storage")
+        case .dotnet: return String(localized: ".NET Framework")
+        case .vcruntime: return String(localized: "Visual C++ runtime")
+        case .gecko: return String(localized: "HTML engine for installers")
+        case .logs: return String(localized: "Logs")
+        case .feedback: return String(localized: "Feedback")
+        case .recommended: return String(localized: "Recommended settings")
+        case .all: return String(localized: "All settings")
+        case .developer: return String(localized: "Developer")
+        case .updates: return String(localized: "Updates")
+        case .about: return String(localized: "About")
+        }
+    }
+
+    var localizedSummary: String {
+        switch self {
+        case .accounts: return String(localized: "Steam, Epic Games and GOG")
+        case .jit: return String(localized: "How BCD gets JIT on this device")
+        case .dock: return String(localized: "Valve's client for your Steam games")
+        case .memory: return String(localized: "Limits, the swap file, sync, eco mode and the background")
+        case .graphics: return String(localized: "Resolution, frame cap and the display")
+        case .appearance: return String(localized: "App colors and saved profiles")
+        case .controls: return String(localized: "Touch controls, pointer and controllers")
+        case .storage: return String(localized: "What BCD keeps on this device")
+        case .dotnet: return String(localized: "Wine Mono for games made with .NET")
+        case .vcruntime: return String(localized: "Microsoft's runtime for Windows games")
+        case .gecko: return String(localized: "Wine Gecko, for installers that show web pages")
+        case .logs: return String(localized: "Send a log, export it, diagnostics")
+        case .feedback: return String(localized: "Say what is broken or could be better")
+        case .recommended: return String(localized: "Every game BCD has a list for")
+        case .all: return String(localized: "Every option, searchable")
+        case .developer: return String(localized: "The Windows desktop, the log, a controller check")
+        case .updates: return String(localized: "Whether a newer BCD is out")
+        case .about: return String(localized: "Version, credits and licenses")
+        }
+    }
+
     var symbol: String {
         switch self {
         case .accounts: return "person.crop.circle"

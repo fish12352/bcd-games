@@ -67,9 +67,9 @@ struct BCDPrefixToolsGroup<Backend: BCDPrefixBackend>: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 18) {
             BCDSettingsGroup(title: "Windows prefix",
-                             footer: BCDPrefixWords.groupFooter) {
-                BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "prefix-copy"), title: backend.busy ? "Working…" : "Make a copy now",
-                                     note: backend.blocked ?? backend.message, symbol: "doc.on.doc", enabled: enabled) { backend.makeCopy() }
+                             footer: LocalizedStringKey(BCDPrefixWords.groupFooter)) {
+                BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "prefix-copy"), title: backend.busy ? LocalizedStringKey("Working…") : LocalizedStringKey("Make a copy now"),
+                                     note: (backend.blocked ?? backend.message).map { LocalizedStringKey($0) }, symbol: "doc.on.doc", enabled: enabled) { backend.makeCopy() }
                 ForEach(backend.copies) { item in copyRow(item) }
                 BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "prefix-export"), title: "Export to Files",
                                      note: "A zip of the same part, for another device, in Files › BCD › Prefix Exports.", symbol: "square.and.arrow.up", enabled: enabled) {
@@ -80,12 +80,12 @@ struct BCDPrefixToolsGroup<Backend: BCDPrefixBackend>: View {
                 BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "prefix-reconfigure"), title: "Start from a fresh registry",
                                      note: "At the next start the registry is the one BCD ships.", symbol: "arrow.counterclockwise", enabled: enabled) {
                     let q = BCDPrefixWords.reconfigureQuestion
-                    model.ask(BCDSettingsConfirm(title: q.title, message: q.message, choices: [.init(title: "Start fresh", destructive: true) { backend.reconfigure() }]))
+                    model.ask(BCDSettingsConfirm(title: LocalizedStringKey(q.title), message: LocalizedStringKey(q.message), choices: [.init(title: "Start fresh", destructive: true) { backend.reconfigure() }]))
                 }
                 BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "prefix-system"), title: "Put Wine's system files back",
                                      note: "Brings back what is missing or empty in C:\\windows.", symbol: "wrench.and.screwdriver", enabled: enabled) {
                     let q = BCDPrefixWords.reinstallQuestion
-                    model.ask(BCDSettingsConfirm(title: q.title, message: q.message, choices: [.init(title: "Put back") { backend.reinstallSystemFiles() }]))
+                    model.ask(BCDSettingsConfirm(title: LocalizedStringKey(q.title), message: LocalizedStringKey(q.message), choices: [.init(title: "Put back") { backend.reinstallSystemFiles() }]))
                 }
             }
         }
@@ -99,18 +99,18 @@ struct BCDPrefixToolsGroup<Backend: BCDPrefixBackend>: View {
                 return
             }
             let q = BCDPrefixWords.importQuestion(summary)
-            model.ask(BCDSettingsConfirm(title: q.title, message: q.message, choices: [.init(title: "Import", destructive: true) { backend.importKit(from: url) }]))
+            model.ask(BCDSettingsConfirm(title: LocalizedStringKey(q.title), message: LocalizedStringKey(q.message), choices: [.init(title: "Import", destructive: true) { backend.importKit(from: url) }]))
         }
     }
 
     private var enabled: Bool { !backend.busy && backend.blocked == nil }
 
     private func copyRow(_ item: BCDPrefixCopyItem) -> some View {
-        BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "prefix-copy." + item.id), title: item.id,
+        BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "prefix-copy." + item.id), title: LocalizedStringKey(item.id),
                              note: "A copy of the prefix's own part. Choose it to put it back or delete it.", detail: item.made.map { BCDFormat.dateTime($0) },
                              symbol: "clock.arrow.circlepath", enabled: enabled) {
             let q = BCDPrefixWords.copyQuestion(item)
-            model.ask(BCDSettingsConfirm(title: q.title, message: q.message, choices: [
+            model.ask(BCDSettingsConfirm(title: LocalizedStringKey(q.title), message: LocalizedStringKey(q.message), choices: [
                 .init(title: "Put this copy back", destructive: true) { backend.putBack(item.id) },
                 .init(title: "Delete this copy", destructive: true) { backend.deleteCopy(item.id) },
             ]))

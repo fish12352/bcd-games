@@ -312,7 +312,7 @@ struct BCDWorkshopCover: View {
             problemLine(problem)
         }
         let subscribedTitle = state.subscribed.map { "Subscribed (\($0.count))" } ?? "Subscribed"
-        BCDEyebrow(text: subscribedTitle).padding(.top, 8).padding(.leading, 4)
+        BCDEyebrow(text: LocalizedStringKey(subscribedTitle)).padding(.top, 8).padding(.leading, 4)
         if let subscribed = state.subscribed {
             if subscribed.isEmpty {
                 Text("No subscribed items. Browse the Workshop to add some.").font(BCDStyle.body(14)).foregroundStyle(BCDStyle.textSoft).padding(.horizontal, 4)

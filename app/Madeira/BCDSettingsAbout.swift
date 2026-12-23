@@ -74,7 +74,7 @@ struct BCDAboutSettings<Backend: BCDAboutBackend>: View {
         BCDSettingsGroup(title: "License texts",
                          footer: "The licenses of BCD and of the projects it is built on, as they ship inside the app.") {
             ForEach(backend.licences) { licence in
-                BCDSettingsActionRow(id: BCDSettingsID.control(.about, "licence.\(licence.id)"), title: licence.title,
+                BCDSettingsActionRow(id: BCDSettingsID.control(.about, "licence.\(licence.id)"), title: LocalizedStringKey(licence.title),
                                      symbol: "doc.text") {
                     model.read(licence.title, text: backend.text(of: licence))
                 }

@@ -436,9 +436,10 @@ struct BCDGameStatusLine: View {
 
 /// A label in small capitals with wide spacing, over a card's contents.
 struct BCDEyebrow: View {
-    let text: String
+    let text: LocalizedStringKey
     var body: some View {
-        Text(text.uppercased())
+        Text(text)
+            .textCase(.uppercase)
             .font(.system(size: 11, weight: BCDInterfaceDesign.isEdition ? .bold : .heavy,
                           design: BCDInterfaceDesign.isEdition ? .monospaced : .rounded))
             .tracking(BCDInterfaceDesign.isEdition ? 1.25 : 2.2)

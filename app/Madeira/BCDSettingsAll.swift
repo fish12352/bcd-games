@@ -78,13 +78,13 @@ struct BCDAllSettings<Backend: BCDAllSettingsBackend>: View {
                 BCDSettingsActionRow(id: BCDSettingsID.control(.all, "reset-defaults"), title: "Reset to Defaults",
                                      symbol: "arrow.counterclockwise") { confirmReset() }
             }
-            if let resetResult { BCDSettingsNotice(text: resetResult) }
+            if let resetResult { BCDSettingsNotice(text: LocalizedStringKey(resetResult)) }
             if backend.changed { BCDSettingsNotice(text: bcdSettingsRestartNote) }
             LazyVStack(alignment: .leading, spacing: 0) {
                 ForEach(lines(shown)) { line in
                     switch line {
                     case .heading(let title):
-                        BCDEyebrow(text: title).padding(.leading, 4).padding(.top, 18).padding(.bottom, 8)
+                        BCDEyebrow(text: LocalizedStringKey(title)).padding(.leading, 4).padding(.top, 18).padding(.bottom, 8)
                     case .option(let entry, let first, let last):
                         BCDConfigRow(entry: entry, value: backend.values[entry.key], separator: !first) { backend.set(entry.key, $0) }
                             .background(BCDStyle.surface, in: UnevenRoundedRectangle(
@@ -122,7 +122,7 @@ struct BCDAllSettings<Backend: BCDAllSettingsBackend>: View {
         typing = nil
         UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
         let message = "Restore all options on this page, including custom lines, Steam Cloud options and search results you have filtered out? Your games, saves, per-game settings and dedicated memory switches are kept."
-        model.ask(BCDSettingsConfirm(title: "Reset All Settings to Defaults?", message: message,
+        model.ask(BCDSettingsConfirm(title: "Reset All Settings to Defaults?", message: LocalizedStringKey(message),
                                      choices: [.init(title: "Restore Defaults", destructive: true, run: {
             do {
                 let count = try backend.resetToDefaults()

@@ -276,7 +276,7 @@ extension BCDSectionKit {
                         if let symbol {
                             Image(systemName: symbol).font(.system(size: 12, weight: .bold)).foregroundStyle(BCDStyle.lavender)
                         }
-                        if let eyebrow { BCDEyebrow(text: eyebrow) }
+                        if let eyebrow { BCDEyebrow(text: LocalizedStringKey(eyebrow)) }
                     }
                     .accessibilityElement(children: .combine)
                     .accessibilityAddTraits(.isHeader)

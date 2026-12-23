@@ -164,7 +164,7 @@ struct BCDMemorySettings<Backend: BCDMemoryBackend>: View {
                                          note: "Every game starts with its threads at low priority: cooler and longer on battery, but slower. Handy for loading screens.",
                                          isOn: backend.eco) { backend.setEco($0) }
                     // madeira-bcd (Porthole port, item 5): scheduler hints for a running game, an experiment; off unless chosen.
-                    BCDSettingsValueRow(id: BCDSettingsID.control(.memory, "sched-hints"), title: BCDSchedHints.title, note: BCDSchedHints.note,
+                    BCDSettingsValueRow(id: BCDSettingsID.control(.memory, "sched-hints"), title: LocalizedStringKey(BCDSchedHints.title), note: LocalizedStringKey(BCDSchedHints.note),
                                         choices: BCDSchedHints.choices.map { BCDSettingsChoice(value: $0.0, label: $0.1) },
                                         value: backend.schedHints) { backend.setSchedHints($0) }
                 }
@@ -180,7 +180,7 @@ struct BCDMemorySettings<Backend: BCDMemoryBackend>: View {
                                     note: "A Steam, Epic, GOG, EA or itch.io download goes on for this long after you leave BCD, where iOS would otherwise stop it. iOS 26 and later often keeps a download going by itself.",
                                     choices: BCDBackgroundRows.choices(current: backend.backgroundDownload, steps: BCDBackgroundRows.downloadSteps),
                                     value: backend.backgroundDownload) { backend.setBackgroundDownload($0) }
-                BCDSettingsValueRow(id: BCDSettingsID.control(.memory, "background-cpu"), title: BCDBackgroundCPU.title, note: BCDBackgroundCPU.note,
+                BCDSettingsValueRow(id: BCDSettingsID.control(.memory, "background-cpu"), title: LocalizedStringKey(BCDBackgroundCPU.title), note: LocalizedStringKey(BCDBackgroundCPU.note),
                                     choices: BCDBackgroundCPU.choices(current: backend.backgroundCPU).map { BCDSettingsChoice(value: $0.value, label: $0.label) },
                                     value: backend.backgroundCPU) { backend.setBackgroundCPU($0) }
                 BCDSettingsToggleRow(id: BCDSettingsID.control(.memory, "background-sound"), title: "Hear the game meanwhile",
@@ -190,8 +190,8 @@ struct BCDMemorySettings<Backend: BCDMemoryBackend>: View {
             if backend.extensionTestAvailable {
                 BCDSettingsGroup(title: "Experiments") {
                     BCDSettingsActionRow(id: BCDSettingsID.control(.memory, "extension-test"),
-                                         title: backend.extensionTestRunning ? "Testing the helper's memory…" : "Test the helper's memory",
-                                         note: backend.extensionTestLine ?? "Checks whether memory made by BCD's helper extension stays outside BCD's own limit. The result goes to the log.",
+                                         title: backend.extensionTestRunning ? LocalizedStringKey("Testing the helper's memory…") : LocalizedStringKey("Test the helper's memory"),
+                                         note: LocalizedStringKey(backend.extensionTestLine ?? "Checks whether memory made by BCD's helper extension stays outside BCD's own limit. The result goes to the log."),
                                          symbol: "memorychip", enabled: !backend.extensionTestRunning) { backend.runExtensionTest() }
                 }
             }
@@ -200,7 +200,7 @@ struct BCDMemorySettings<Backend: BCDMemoryBackend>: View {
     }
 
     private func row(_ key: BCDMemoryKey, _ title: String, _ note: String, enabled: Bool = true) -> some View {
-        BCDSettingsValueRow(id: BCDSettingsID.control(.memory, key.rawValue), title: title, note: note,
+        BCDSettingsValueRow(id: BCDSettingsID.control(.memory, key.rawValue), title: LocalizedStringKey(title), note: LocalizedStringKey(note),
                             choices: backend.choices(key).map { BCDSettingsChoice(value: $0, label: Self.label(key, $0)) },
                             value: backend.value(key), enabled: enabled) { backend.set(key, $0) }
     }
@@ -363,17 +363,17 @@ struct BCDGraphicsSettings<Backend: BCDGraphicsBackend>: View {
             BCDSettingsGroup(title: "Experimental", footer: "A game's own switch, on its page under Display, comes first.") {
                 BCDSettingsToggleRow(id: BCDSettingsID.control(.graphics, "present-fx"),
                                      title: "Live upscaling and frame generation",
-                                     note: BCDFrameGenMenu.switchNote,
+                                     note: LocalizedStringKey(BCDFrameGenMenu.switchNote),
                                      isOn: backend.presentFX) { backend.setPresentFX($0) }
                 // madeira-bcd (Porthole port, item 3): what iOS's own frame interpolation does on this device, without a game. iOS 26
                 // has it; below that the page is as it was.
                 if #available(iOS 26.0, *) {
                     let probe = backend.vtProbe
-                    BCDSettingsActionRow(id: BCDSettingsID.control(.graphics, "vt-probe"), title: BCDVTInterp.Probe.title,
-                                         note: backend.vtProbeBlocked ?? BCDVTInterp.Probe.detail,
+                    BCDSettingsActionRow(id: BCDSettingsID.control(.graphics, "vt-probe"), title: LocalizedStringKey(BCDVTInterp.Probe.title),
+                                         note: LocalizedStringKey(backend.vtProbeBlocked ?? BCDVTInterp.Probe.detail),
                                          symbol: "film.stack", enabled: !probe.running && backend.vtProbeBlocked == nil) { backend.vtProbeRun() }
                     if probe.running || !probe.text.isEmpty {
-                        BCDSettingsInfoRow(title: "Apple frame interpolation on this device", note: probe.words, value: probe.value)
+                        BCDSettingsInfoRow(title: "Apple frame interpolation on this device", note: LocalizedStringKey(probe.words), value: probe.value)
                     }
                 }
             }
@@ -393,7 +393,7 @@ struct BCDGraphicsSettings<Backend: BCDGraphicsBackend>: View {
                                     note: "Optional Adobe .cube color grading file imported below.",
                                     choices: lutChoices, value: backend.postFXLUT) { backend.setPostFXLUT($0) }
                 BCDSettingsActionRow(id: BCDSettingsID.control(.graphics, "postfx-lut-import"), title: "Import .cube LUT",
-                                     note: backend.postFXMessage, symbol: "cube.transparent") {
+                                     note: backend.postFXMessage.map { LocalizedStringKey($0) }, symbol: "cube.transparent") {
                     _ = BCDFilePicker.present(types: [.data, .item]) { url in
                         backend.importPostFXLUT(from: url)
                     }
@@ -406,10 +406,10 @@ struct BCDGraphicsSettings<Backend: BCDGraphicsBackend>: View {
                     }
                 }
             }
-            BCDSettingsGroup(title: "Lossless Scaling", footer: BCDLossless.setupFooter) {
+            BCDSettingsGroup(title: "Lossless Scaling", footer: LocalizedStringKey(BCDLossless.setupFooter)) {
                 let setup = backend.lossless
                 BCDSettingsInfoRow(title: "Frame generation with your copy",
-                                   note: [setup.words + (setup.progress.map { " \(Int(($0 * 100).rounded()))%" } ?? ""), setup.message].compactMap { $0 }.joined(separator: " "),
+                                   note: LocalizedStringKey([setup.words + (setup.progress.map { " \(Int(($0 * 100).rounded()))%" } ?? ""), setup.message].compactMap { $0 }.joined(separator: " ")),
                                    value: setup.usable ? "Ready" : setup.installed ? "Check needed" : "Not set up")
                 if setup.installed {
                     BCDSettingsActionRow(id: BCDSettingsID.control(.graphics, "lossless-check"), title: "Check my Steam purchase again",
@@ -442,7 +442,7 @@ struct BCDGraphicsSettings<Backend: BCDGraphicsBackend>: View {
             if backend.restartNeeded { BCDSettingsNotice(text: bcdSettingsRestartNote) }
             // OpenGL is a game's choice (its page, Options, Direct3D): this says so, once, where graphics are chosen for every game.
             BCDSettingsGroup(title: "OpenGL") {
-                BCDSettingsInfoRow(title: BCDOpenGL.settingsTitle, note: BCDOpenGL.settingsNote, value: BCDOpenGL.settingsValue)
+                BCDSettingsInfoRow(title: LocalizedStringKey(BCDOpenGL.settingsTitle), note: LocalizedStringKey(BCDOpenGL.settingsNote), value: BCDOpenGL.settingsValue)
             }
             BCDSettingsGroup {
                 BCDSettingsActionRow(id: BCDSettingsID.control(.graphics, "more"), title: "More graphics options",
@@ -625,7 +625,7 @@ struct BCDControlsSettings<Backend: BCDControlsBackend>: View {
                                      note: "Move, resize and map the controls. Turn the device on its side to edit.",
                                      symbol: "slider.horizontal.below.rectangle") { openEditor() }
             }
-            BCDSettingsGroup(title: "Pointer", footer: pointerNote) {
+            BCDSettingsGroup(title: "Pointer", footer: LocalizedStringKey(pointerNote)) {
                 BCDSettingsValueRow(id: id("pointer"), title: "How touch moves the pointer",
                                     choices: BCDPointerMode.allCases.map { BCDSettingsChoice(value: $0.rawValue, label: $0.title) },
                                     value: backend.pointer.rawValue) { backend.setPointer(BCDPointerMode(rawValue: $0) ?? .absolute) }
@@ -737,7 +737,7 @@ struct BCDControlsSettings<Backend: BCDControlsBackend>: View {
 
     private func speedRow(_ name: String, _ title: String, _ value: Double, note: String? = nil,
                           set: @escaping (Double) -> Void) -> some View {
-        BCDSettingsValueRow(id: id(name), title: title, note: note,
+        BCDSettingsValueRow(id: id(name), title: LocalizedStringKey(title), note: note.map { LocalizedStringKey($0) },
                             choices: speedSteps.map { BCDSettingsChoice(value: String($0), label: String(format: "%g×", $0)) },
                             value: Self.snap(value, speedSteps)) { set(Double($0) ?? value) }
     }
@@ -980,16 +980,16 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
                 }
                 ForEach(games) { game in gameRow(game) }
                 BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "add-every-game"),
-                                     title: backend.addingGames ? "Looking for games…" : "Add every game on drive C:",
-                                     note: backend.addGamesMessage ?? "Looks through drive C: and adds each game's main program to your library.",
+                                     title: backend.addingGames ? LocalizedStringKey("Looking for games…") : LocalizedStringKey("Add every game on drive C:"),
+                                     note: LocalizedStringKey(backend.addGamesMessage ?? "Looks through drive C: and adds each game's main program to your library."),
                                      symbol: "square.and.arrow.down.on.square", enabled: !backend.addingGames) { backend.addEveryGame() }
             }
             driveCFolders
             BCDSettingsGroup(title: "Saves",
                              footer: "One zip of every Windows user's saves: their Documents, Saved Games and AppData folders, without caches. Keep it somewhere safe, in Files or iCloud Drive. Restoring puts its files back and overwrites saves of the same name.") {
                 BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "backup"),
-                                     title: backend.savesBusy ? "Working…" : "Back up every save",
-                                     note: backend.savesMessage, symbol: "externaldrive.badge.icloud", enabled: !backend.savesBusy) {
+                                     title: backend.savesBusy ? LocalizedStringKey("Working…") : LocalizedStringKey("Back up every save"),
+                                     note: backend.savesMessage.map { LocalizedStringKey($0) }, symbol: "externaldrive.badge.icloud", enabled: !backend.savesBusy) {
                     backend.backupSaves { url in if let url { backup = BCDShareItems(urls: [url]) } }
                 }
                 BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "restore"), title: "Restore from a backup",
@@ -1009,8 +1009,8 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
             }
             if let tools = backend.prefixToolsView { tools }   // round 604: BCDPrefixTools.swift
             BCDSettingsGroup(title: "Shared files",
-                             footer: "What each takes on this device" + (backend.measuring ? ", measuring now." : ".")
-                                + " Clearing never touches your games or their saves.") {
+                             footer: LocalizedStringKey("What each takes on this device" + (backend.measuring ? ", measuring now." : ".")
+                                + " Clearing never touches your games or their saves.")) {
                 ForEach(backend.items) { item in itemRow(item) }
             }
         }
@@ -1049,8 +1049,8 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
                                 footer: "Choose a folder on a USB-C SSD or drive in Files, or the whole drive. Windows sees it as its own drive letter and as C:\\External\\<name>. Steam libraries on it (steamapps or SteamLibrary) appear in your library and start through BCD Dock; Find games adds its other games. A Steam game's page can install it on the drive (in <name>\\SteamLibrary), and Options › Location moves a game between this device and a drive. Use an exFAT or APFS drive; NTFS is read-only on iPhone and iPad. Keep the drive connected while playing. After you plug it in again BCD opens it by itself; if it does not, tap the drive and choose Reconnect.") {
             ForEach(drives) { drive in driveRow(drive) }
             BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "external-add"),
-                                 title: drives.isEmpty ? "Add a drive or folder" : "Add another drive or folder",
-                                 note: drives.isEmpty ? backend.externalGamesMessage : nil, symbol: "externaldrive.badge.plus",
+                                 title: drives.isEmpty ? LocalizedStringKey("Add a drive or folder") : LocalizedStringKey("Add another drive or folder"),
+                                 note: (drives.isEmpty ? backend.externalGamesMessage : nil).map { LocalizedStringKey($0) }, symbol: "externaldrive.badge.plus",
                                  enabled: backend.canChangeExternalDrives) {
                 chooseExternalFolder("opened")
             }
@@ -1063,7 +1063,7 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
                     backend.setSteamInstallDrive($0)
                 }
                 if let message = backend.externalGamesMessage {
-                    BCDSettingsInfoRow(title: message, value: "")
+                    BCDSettingsInfoRow(title: LocalizedStringKey(message), value: "")
                 }
             }
         }
@@ -1092,7 +1092,7 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
             note += " · \(BCDFormat.bytes(free)) free" + (drive.total.map { " of \(BCDFormat.bytes($0))" } ?? "")
         }
         return BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "external-drive.\(drive.id)"),
-                                    title: "\(drive.letter): \(drive.name)", note: note,
+                                    title: LocalizedStringKey("\(drive.letter): \(drive.name)"), note: LocalizedStringKey(note),
                                     symbol: drive.connected ? "externaldrive.fill.badge.checkmark" : "externaldrive.badge.xmark",
                                     enabled: backend.canChangeExternalDrives) {
             var choices: [BCDSettingsConfirm.Choice] = []
@@ -1130,9 +1130,9 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
         let folders = backend.driveFolders
         let baseFooter = "Manually copied folders in drive_c. Permanently deletes a folder and its files without moving them to Files Trash. Windows, user saves, External drives, and store-managed folders stay protected."
         let footer = [backend.driveFoldersMessage, baseFooter].compactMap { $0 }.joined(separator: "\n")
-        return BCDSettingsGroup(title: "drive_c folders", footer: footer) {
+        return BCDSettingsGroup(title: "drive_c folders", footer: LocalizedStringKey(footer)) {
             if folders.isEmpty {
-                BCDSettingsInfoRow(title: backend.scanningDriveFolders ? "Scanning drive_c…" : "No manually copied folders in drive_c", value: "")
+                BCDSettingsInfoRow(title: backend.scanningDriveFolders ? LocalizedStringKey("Scanning drive_c…") : LocalizedStringKey("No manually copied folders in drive_c"), value: "")
             } else {
                 ForEach(folders) { folder in
                     let linkText = folder.linkedGames.isEmpty
@@ -1142,16 +1142,16 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
                         ? ""
                         : "\n\nRemoves from your library: \(folder.linkedGames.joined(separator: ", "))."
                     BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "drive-folder.\(folder.id)"),
-                                         title: folder.name,
-                                         note: linkText,
+                                         title: LocalizedStringKey(folder.name),
+                                         note: LocalizedStringKey(linkText),
                                          detail: BCDFormat.bytes(folder.bytes),
                                          symbol: "trash",
                                          enabled: backend.canChangeExternalDrives && !backend.deletingDriveFolder) {
                         model.ask(BCDSettingsConfirm(
                             title: "Delete \(folder.name) permanently?",
-                            message: "Path: \(folder.windowsPath)\n(\(folder.relativePath))\nSize: \(BCDFormat.bytes(folder.bytes)) (\(folder.fileCount) files)\n\n"
+                            message: LocalizedStringKey("Path: \(folder.windowsPath)\n(\(folder.relativePath))\nSize: \(BCDFormat.bytes(folder.bytes)) (\(folder.fileCount) files)\n\n"
                                 + "Permanently deletes this folder and all its files from your device without moving them to Trash. This cannot be undone."
-                                + linkedWarning,
+                                + linkedWarning),
                             choices: [.init(title: "Delete permanently", destructive: true) {
                                 backend.deleteDriveFolder(folder.relativePath)
                             }],
@@ -1166,8 +1166,8 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
     private func gameRow(_ game: BCDGame) -> some View {
         let open = model.backends.openGame
         let place = game.place == .externalDrive ? "On the external drive" : "On this device"
-        return BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "game.\(game.id)"), title: game.title,
-                                    note: game.store == .local ? place : "\(game.store.title) · \(place)",
+        return BCDSettingsActionRow(id: BCDSettingsID.control(.storage, "game.\(game.id)"), title: LocalizedStringKey(game.title),
+                                    note: LocalizedStringKey(game.store == .local ? place : "\(game.store.title) · \(place)"),
                                     detail: game.size.map(BCDFormat.bytes) ?? "—",
                                     symbol: open == nil ? nil : "chevron.right") {
             open?(game)
@@ -1179,13 +1179,13 @@ struct BCDStorageSettings<Backend: BCDStorageBackend>: View {
         let size = item.bytes.map(BCDFormat.bytes) ?? "…"
         return Group {
             if item.clearable {
-                BCDSettingsActionRow(id: BCDSettingsID.control(.storage, item.id), title: words.0, note: words.1,
+                BCDSettingsActionRow(id: BCDSettingsID.control(.storage, item.id), title: LocalizedStringKey(words.0), note: LocalizedStringKey(words.1),
                                      detail: size, symbol: "trash", enabled: (item.bytes ?? 0) > 0) {
-                    model.ask(BCDSettingsConfirm(title: "Clear \(words.0.lowercased())?", message: words.1,
+                    model.ask(BCDSettingsConfirm(title: "Clear \(words.0.lowercased())?", message: LocalizedStringKey(words.1),
                                                  choices: [.init(title: "Clear", destructive: true) { backend.clear(item.id) }]))
                 }
             } else {
-                BCDSettingsInfoRow(title: words.0, note: words.1, value: size)
+                BCDSettingsInfoRow(title: LocalizedStringKey(words.0), note: LocalizedStringKey(words.1), value: size)
             }
         }
     }
@@ -1227,12 +1227,12 @@ struct BCDDotNetSettings<Backend: BCDDotNetBackend>: View {
                     BCDProgressBar(fraction: fraction).padding(.horizontal, 14).padding(.bottom, 14)
                 case .missing:
                     BCDSettingsActionRow(id: BCDSettingsID.control(.dotnet, "download"),
-                                         title: backend.error == nil ? "Download Wine Mono" : "Try again",
-                                         note: backend.error, detail: BCDFormat.bytes(backend.downloadBytes),
+                                         title: backend.error == nil ? LocalizedStringKey("Download Wine Mono") : LocalizedStringKey("Try again"),
+                                         note: backend.error.map { LocalizedStringKey($0) }, detail: BCDFormat.bytes(backend.downloadBytes),
                                          symbol: "arrow.down.circle.fill") { backend.install() }
                 case .installed:
                     BCDSettingsActionRow(id: BCDSettingsID.control(.dotnet, "remove"), title: "Remove Wine Mono",
-                                         note: backend.error, detail: backend.installedBytes.map(BCDFormat.bytes),
+                                         note: backend.error.map { LocalizedStringKey($0) }, detail: backend.installedBytes.map(BCDFormat.bytes),
                                          symbol: "trash", destructive: true) {
                         model.ask(BCDSettingsConfirm(title: "Remove Wine Mono?",
                                                      message: ".NET games will not start until you download it again.",
@@ -1303,7 +1303,7 @@ struct BCDVCRuntimeSettings<Backend: BCDVCRuntimeBackend>: View {
         VStack(alignment: .leading, spacing: 18) {
             BCDSettingsGroup(title: "Visual C++ 2015–2022, 64-bit",
                              footer: "Most Windows games are built with Microsoft's tools and need this runtime to start. BCD fetches it straight from Microsoft, about 25 MB, keeps only its DLLs exactly as Microsoft ships them, and runs nothing from the download.") {
-                BCDSettingsInfoRow(title: "On this device", note: versionNote, value: sourceText,
+                BCDSettingsInfoRow(title: "On this device", note: versionNote.map { LocalizedStringKey($0) }, value: sourceText,
                                    valueColor: backend.source == .none ? BCDStyle.textSoft : BCDStyle.mint)
                 switch backend.state {
                 case .downloading(let received, let expected):
@@ -1383,7 +1383,7 @@ struct BCDMFC32Settings<Backend: BCDVCRuntimeBackend>: View {
     var body: some View {
         BCDSettingsGroup(title: "MFC, 32-bit",
                          footer: "A few 32-bit games and their plug-ins need Microsoft's MFC (mfc140u.dll). BCD fetches Microsoft's 32-bit package, about 14 MB, keeps only its four MFC DLLs exactly as Microsoft ships them, and gives them to a game whose config says env.MADEIRA_MFC32 = 1 (auto-tune adds it after a start that fails for it).") {
-            BCDSettingsInfoRow(title: "On this device", note: versionNote, value: backend.source == .none ? "Not installed" : "Downloaded",
+            BCDSettingsInfoRow(title: "On this device", note: versionNote.map { LocalizedStringKey($0) }, value: backend.source == .none ? "Not installed" : "Downloaded",
                                valueColor: backend.source == .none ? BCDStyle.textSoft : BCDStyle.mint)
             switch backend.state {
             case .downloading(let received, let expected):
@@ -1604,13 +1604,13 @@ struct BCDLogsSettings<Backend: BCDLogsBackend>: View {
                         BCDSettingsInfoRow(title: "Preferred port was in use", value: "Using \(port)")
                     }
                     BCDSettingsActionRow(id: BCDSettingsID.control(.logs, "copy-live-url"), title: "Copy live log URL",
-                                         note: url.absoluteString, detail: copied == url.absoluteString ? "Copied" : nil,
+                                         note: LocalizedStringKey(url.absoluteString), detail: copied == url.absoluteString ? "Copied" : nil,
                                          symbol: "doc.on.doc") {
                         backend.copy(url.absoluteString)
                         copied = url.absoluteString
                     }
                 case .failed(let message):
-                    BCDSettingsInfoRow(title: "Live logs unavailable", note: message + " Turn access off and on to retry.", value: "")
+                    BCDSettingsInfoRow(title: "Live logs unavailable", note: LocalizedStringKey(message + " Turn access off and on to retry."), value: "")
                 }
             }
             BCDSettingsGroup(title: "Send a log",
@@ -1619,7 +1619,7 @@ struct BCDLogsSettings<Backend: BCDLogsBackend>: View {
                     BCDSettingsInfoRow(title: "No logs yet", note: "A log appears once a game has run.", value: "")
                 }
                 ForEach(backend.recent) { log in
-                    BCDSettingsActionRow(id: BCDSettingsID.control(.logs, "send.\(log.name)"), title: BCDSettingsText.logName(log.name),
+                    BCDSettingsActionRow(id: BCDSettingsID.control(.logs, "send.\(log.name)"), title: LocalizedStringKey(BCDSettingsText.logName(log.name)),
                                          note: "\(BCDFormat.dateTime(log.date)) · \(BCDFormat.bytes(log.bytes))",
                                          symbol: "paperplane", enabled: !backend.sending) { confirmSend(log) }
                 }
@@ -1632,7 +1632,7 @@ struct BCDLogsSettings<Backend: BCDLogsBackend>: View {
             if !backend.sent.isEmpty {
                 BCDSettingsGroup(title: "Sent", footer: "Choose a code to copy it.") {
                     ForEach(backend.sent.prefix(5)) { item in
-                        BCDSettingsActionRow(id: BCDSettingsID.control(.logs, "sent.\(item.code)"), title: item.code,
+                        BCDSettingsActionRow(id: BCDSettingsID.control(.logs, "sent.\(item.code)"), title: LocalizedStringKey(item.code),
                                              note: "\(BCDSettingsText.logName(item.name)) · \(BCDFormat.dateTime(item.date))",
                                              detail: copied == item.code ? "Copied" : nil, symbol: "doc.on.doc") {
                             backend.copy(item.code)
@@ -1660,7 +1660,7 @@ struct BCDLogsSettings<Backend: BCDLogsBackend>: View {
                                      note: "A log of 1.5 MB or more is sent without most of its repeated diagnostics: the first 150 lines of each kind and one in 40 after that, with BCD's own lines, its measurements and the start and end of the log kept whole. It sends faster; the log on this device stays complete. Off: logs are sent whole.",
                                      isOn: backend.thinsLogs) { backend.setThinsLogs($0) }
                 ForEach(BCDDiagnostic.allCases) { item in
-                    BCDSettingsToggleRow(id: BCDSettingsID.control(.logs, item.rawValue), title: item.title, note: item.note,
+                    BCDSettingsToggleRow(id: BCDSettingsID.control(.logs, item.rawValue), title: LocalizedStringKey(item.title), note: LocalizedStringKey(item.note),
                                          isOn: backend.diagnostic(item)) { backend.setDiagnostic(item, $0) }
                 }
                 BCDSettingsActionRow(id: BCDSettingsID.control(.logs, "more"), title: "More logging options",
@@ -1730,22 +1730,23 @@ struct BCDLogsSettings<Backend: BCDLogsBackend>: View {
         let items = backend.recent.map { BCDLogChoice.Item(name: $0.name, modified: $0.date, hasGame: $0.hasGame) }
         if !log.hasGame, items.first?.name == log.name, let i = BCDLogChoice.gameLogToOffer(items, now: Date()) {
             let game = backend.recent[i]
-            model.ask(BCDSettingsConfirm(title: "Send \(BCDSettingsText.logName(log.name))?",
-                                         message: "This log holds only what BCD did since it was opened again; no game ran in it. The game you played "
-                                            + "is in \u{201C}\(BCDSettingsText.logName(game.name))\u{201D} (\(BCDFormat.dateTime(game.date)))."
-                                            + (backend.sendLogAdvice.map { "\n\n" + $0 } ?? ""),
-                                         choices: [.init(title: "Send \(BCDSettingsText.logName(game.name))") {
+            let advice = backend.sendLogAdvice.map { "\n\n" + $0 } ?? ""
+            let message = LocalizedStringKey("This log holds only what BCD did since it was opened again; no game ran in it. The game you played "
+                                            + "is in \u{201C}\(BCDSettingsText.logName(game.name))\u{201D} (\(BCDFormat.dateTime(game.date)))." + advice)
+            model.ask(BCDSettingsConfirm(title: LocalizedStringKey("Send \(BCDSettingsText.logName(log.name))?"),
+                                         message: message,
+                                         choices: [.init(title: LocalizedStringKey("Send \(BCDSettingsText.logName(game.name))")) {
                                                        BCDLogComment.ask(for: URL(fileURLWithPath: game.id)) { backend.send(game, comment: $0) } },
-                                                   .init(title: "Send this log anyway") {
+                                                   .init(title: LocalizedStringKey("Send this log anyway")) {
                                                        BCDLogComment.ask(for: URL(fileURLWithPath: log.id)) { backend.send(log, comment: $0) } }]))
             return
         }
         // An install without the increased memory limit: the setup is the usual cause, so say what fixes it
         // first (MemoryRights.swift, through the live backend); sending is still possible.
-        model.ask(BCDSettingsConfirm(title: "Send \(BCDSettingsText.logName(log.name))?",
-                                     message: "\(BCDFormat.bytes(log.bytes)), cleaned on this device before it leaves."
-                                        + (backend.sendLogAdvice.map { "\n\n" + $0 } ?? ""),
-                                     choices: [.init(title: "Send") { BCDLogComment.ask(for: URL(fileURLWithPath: log.id)) { backend.send(log, comment: $0) } }]))
+        let advice = backend.sendLogAdvice.map { "\n\n" + $0 } ?? ""
+        model.ask(BCDSettingsConfirm(title: LocalizedStringKey("Send \(BCDSettingsText.logName(log.name))?"),
+                                     message: LocalizedStringKey("\(BCDFormat.bytes(log.bytes)), cleaned on this device before it leaves." + advice),
+                                     choices: [.init(title: LocalizedStringKey("Send")) { BCDLogComment.ask(for: URL(fileURLWithPath: log.id)) { backend.send(log, comment: $0) } }]))
     }
 }
 
@@ -1867,7 +1868,7 @@ struct BCDDeveloperSettings<Backend: BCDDeveloperBackend>: View {
                                      symbol: "doc.text") { model.go(to: .logs) }
             }
             BCDSettingsGroup(title: "Controller check", footer: "Press a button or move a stick: the lines follow it.") {
-                BCDSettingsInfoRow(title: backend.controllerName ?? "No controller connected", value: "")
+                BCDSettingsInfoRow(title: LocalizedStringKey(backend.controllerName ?? "No controller connected"), value: "")
                 if !backend.controllerInput.isEmpty {
                     VStack(alignment: .leading, spacing: 4) {
                         ForEach(backend.controllerInput, id: \.self) { line in
@@ -1891,9 +1892,9 @@ struct BCDSettingsPlaceholder: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 18) {
-            BCDSettingsGroup(title: "Coming here", footer: footer) {
+            BCDSettingsGroup(title: "Coming here", footer: LocalizedStringKey(footer)) {
                 ForEach(rows, id: \.0) { row in
-                    BCDSettingsRowLabel(title: row.0, note: row.1) {
+                    BCDSettingsRowLabel(title: LocalizedStringKey(row.0), note: LocalizedStringKey(row.1)) {
                         Text("Soon").font(BCDStyle.label(12)).foregroundStyle(BCDStyle.lavender)
                             .padding(.horizontal, 9).padding(.vertical, 4)
                             .overlay(Capsule().strokeBorder(BCDStyle.stroke, lineWidth: 1))

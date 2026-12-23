@@ -2834,7 +2834,7 @@ private struct BCDGameOptionsList: View {
                 .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
                     .strokeBorder(BCDStyle.stroke, lineWidth: 1).allowsHitTesting(false))
             } else {
-                BCDEyebrow(text: section.title).padding(.top, 10).padding(.leading, 4)
+                BCDEyebrow(text: LocalizedStringKey(section.title)).padding(.top, 10).padding(.leading, 4)
                 ForEach(section.rows) { BCDGameRowView(row: $0) }
             }
             if let note = section.note {
@@ -3029,7 +3029,7 @@ private struct BCDGameOptionsList: View {
             }
             ForEach(group.settings) { setting in
                 if let heading = setting.heading {
-                    BCDEyebrow(text: heading).padding(.top, setting.id == group.settings.first?.id ? 2 : 12).padding(.leading, 4)
+                    BCDEyebrow(text: LocalizedStringKey(heading)).padding(.top, setting.id == group.settings.first?.id ? 2 : 12).padding(.leading, 4)
                 }
                 BCDGameRowView(row: row(setting))
             }
@@ -3107,7 +3107,7 @@ private struct BCDGameOptionsList: View {
         VStack(alignment: .leading, spacing: 6) {
             ForEach(Self.runs(setting.choices)) { run in
                 if let group = run.group {
-                    BCDEyebrow(text: group).padding(.top, run.start == 0 ? 4 : 12).padding(.leading, 4)
+                    BCDEyebrow(text: LocalizedStringKey(group)).padding(.top, run.start == 0 ? 4 : 12).padding(.leading, 4)
                 }
                 if run.keys {
                     capsGrid(setting, run)
@@ -3277,7 +3277,7 @@ private struct BCDGameOptionsList: View {
             // madeira-bcd: what the next sync would move, before it moves (nothing is shown when nothing waits)
             ForEach([(true, goingUp), (false, comingDown)], id: \.0) { up, list in
                 if !list.rows.isEmpty {
-                    BCDEyebrow(text: BCDCloudPendingList.heading(up: up, cloud: names.cloud)).padding(.top, 10).padding(.leading, 4)
+                    BCDEyebrow(text: LocalizedStringKey(BCDCloudPendingList.heading(up: up, cloud: names.cloud))).padding(.top, 10).padding(.leading, 4)
                     ForEach(list.rows, id: \.id) { row in
                         BCDGameRowView(row: BCDGameRow(id: "pending." + row.id, title: row.title, detail: row.detail, still: true))
                     }

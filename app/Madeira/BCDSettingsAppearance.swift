@@ -94,28 +94,10 @@ struct BCDAppearanceSettings: View {
                 }
                 BCDSettingsActionRow(id: id("reset"), title: "Use BCD Violet", symbol: "arrow.counterclockwise") { themes.select("bcd-violet") }
             }
-            if let error = themes.storageError { BCDSettingsNotice(text: error) }
+            if let error = themes.storageError { BCDSettingsNotice(text: LocalizedStringKey(error)) }
         }
         .sheet(item: $picker, onDismiss: { model.cover(nil); editingWithPad = false }) { target in
-            Group {
-                if editingWithPad {
-                    controllerColorEditor(target)
-                } else {
-                    VStack(alignment: .leading, spacing: 20) {
-                        HStack {
-                            Text(target.rawValue).font(BCDStyle.heading(22))
-                            Spacer()
-                            Button("Done") { picker = nil }.font(BCDStyle.label(16))
-                        }
-                        ColorPicker("Choose a color", selection: target == .main ? mainColor : barColor, supportsOpacity: false)
-                        if target == .main { preview } else { barPreview }
-                    }
-                }
-            }
-            .padding(24).foregroundStyle(BCDStyle.text).tint(BCDStyle.lavender)
-            .coordinateSpace(name: BCDFocus.space)
-            .presentationDetents(editingWithPad ? [.large] : [.medium]).presentationDragIndicator(.visible)
-            .presentationBackground(BCDStyle.surface).preferredColorScheme(BCDEdition.colorScheme)
+            colorSheet(target)
         }
         .onChange(of: picker) { _, target in
             if target != nil {
@@ -147,6 +129,29 @@ struct BCDAppearanceSettings: View {
     }
 
     private func id(_ name: String) -> String { BCDSettingsID.control(.appearance, name) }
+
+    @ViewBuilder
+    private func colorSheet(_ target: PickerTarget) -> some View {
+        Group {
+            if editingWithPad {
+                controllerColorEditor(target)
+            } else {
+                VStack(alignment: .leading, spacing: 20) {
+                    HStack {
+                        Text(target.rawValue).font(BCDStyle.heading(22))
+                        Spacer()
+                        Button("Done") { picker = nil }.font(BCDStyle.label(16))
+                    }
+                    ColorPicker("Choose a color", selection: target == .main ? mainColor : barColor, supportsOpacity: false)
+                    if target == .main { preview } else { barPreview }
+                }
+            }
+        }
+        .padding(24).foregroundStyle(BCDStyle.text).tint(BCDStyle.lavender)
+        .coordinateSpace(name: BCDFocus.space)
+        .presentationDetents(editingWithPad ? [.large] : [.medium]).presentationDragIndicator(.visible)
+        .presentationBackground(BCDStyle.surface).preferredColorScheme(BCDEdition.colorScheme)
+    }
 
     private func openColorWithPad(_ target: PickerTarget) {
         editingWithPad = BCDInterfaceDesign.isEdition
@@ -229,7 +234,7 @@ struct BCDAppearanceSettings: View {
             }
             if !systemBar {
                 Button { picker = .rail } label: {
-                    BCDSettingsRowLabel(title: "Bar color", note: themes.isDark ? "Dark" : "Light") {
+                    BCDSettingsRowLabel(title: "Bar color", note: themes.isDark ? LocalizedStringKey("Dark") : LocalizedStringKey("Light")) {
                         HStack(spacing: 8) {
                             Text(themes.railOverride?.hex ?? "Default").font(BCDStyle.label(14))
                             Circle().fill(themes.railColor.color).frame(width: 25, height: 25)

@@ -13,7 +13,7 @@ struct BCDDuoEnhancementsSettingsRow: View {
 
     var body: some View {
         BCDSettingsToggleRow(id: BCDSettingsID.control(.graphics, "duo-interface"),
-            title: "Duo enhancements (experimental)", note: note, isOn: on) { value in
+            title: "Duo enhancements (experimental)", note: LocalizedStringKey(note), isOn: on) { value in
             BCDDuoFeatures.store(value)
             on = value
             fputs("[foldable] duo interface switch \(value ? "on" : "off") (applies from the next start of BCD; running now: \(BCDDuoFeatures.active ? "on" : "off"))\n", stderr)
@@ -36,7 +36,7 @@ struct BCDFoldableSettingsRow: View {
 
     var body: some View {
         BCDSettingsToggleRow(id: BCDSettingsID.control(.graphics, "foldable"), title: "Foldable iPhone support (experimental)",
-                             note: note, isOn: on) { value in
+                             note: LocalizedStringKey(note), isOn: on) { value in
             BCDFoldableSwitch.store(value)
             on = value
             fputs("[foldable] switch \(value ? "on" : "off") (applies from the next start of BCD; running now: \(BCDFoldable.active ? "on" : "off"))\n", stderr)
@@ -57,9 +57,9 @@ struct BCDTabletopTouchpadSettingsRow: View {
 
     var body: some View {
         BCDSettingsToggleRow(id: BCDSettingsID.control(.graphics, "foldable-touchpad"), title: "Touchpad below the fold",
-                             note: "With Foldable iPhone support on, when the phone is half folded with the fold across the screen, the game is above "
+                             note: LocalizedStringKey("With Foldable iPhone support on, when the phone is half folded with the fold across the screen, the game is above "
                                  + "the fold and the screen below it is a touchpad: one finger moves the pointer, a tap clicks, two fingers "
-                                 + "right-click and scroll. The on-screen controls stay where they are. Off: only the controls are below the fold.",
+                                 + "right-click and scroll. The on-screen controls stay where they are. Off: only the controls are below the fold."),
                              isOn: on) { value in
             BCDTabletopTouchpad.store(value)
             on = value
