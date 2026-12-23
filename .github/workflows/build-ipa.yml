@@ -8,19 +8,6 @@ on:
         description: "Run make check after building"
         type: boolean
         default: false
-  push:
-    branches:
-      - main
-      - zh-hans
-    paths:
-      - ".github/workflows/build-ipa.yml"
-      - "app/**"
-      - "build/**"
-      - "mk/**"
-      - "tools/**"
-      - "tests/**"
-      - "docs/local-build/BUILD-NUMBER"
-
 concurrency:
   group: build-ipa-${{ github.ref }}
   cancel-in-progress: false
@@ -55,14 +42,15 @@ jobs:
             curl -fsSL "$MSC_PKG_URL" -o "/tmp/msc/Metal_Shader_Converter.pkg"
             echo "pkg=/tmp/msc/Metal_Shader_Converter.pkg" >> "$GITHUB_OUTPUT"
           elif [ ! -f app/Madeira/d3d12/libmetalirconverter.dylib ]; then
-            mkdir -p app/Madeira/d3d12
-            curl -fsSL "https://github.com/m7830380-cyber/bcd-games-steamtools/releases/download/msc-dylib/libmetalirconverter.dylib" \
-              -o app/Madeira/d3d12/libmetalirconverter.dylib
+            echo "::error::Set the repository secret MSC_PKG_URL to Apple's Metal Shader Converter 4.0 beta 4.pkg"
+            exit 1
           fi
         env:
           MSC_PKG_URL: ${{ secrets.MSC_PKG_URL }}
 
       - name: Build components (make steps)
+        env:
+          MADEIRA_MSC_PACKAGE: ${{ steps.msc.outputs.pkg }}
         run: |
           if [ -n "${{ steps.msc.outputs.pkg }}" ]; then
             make steps MSC_PKG="${{ steps.msc.outputs.pkg }}"
