@@ -89,9 +89,9 @@ final class DepotDownloader {
     /// "depot|host" -> "?auth=…" fragment and when to ask again. The downloader lives for the app run: a token is reused only
     /// until Steam's expiry, and a failed request only briefly, so Try again asks afresh.
     private var cdnAuthTokens: [String: (fragment: String, until: Date)] = [:]
-    private let maxConcurrentChunks = 8
+    private let maxConcurrentChunks = 24
     private let attemptsPerChunk = 5
-    private let hostPoolSize = 6
+    private let hostPoolSize = 12
     /// Whether a content server leaves the chunk rotation only after repeated
     /// failures (ContentHostHealth). Set by the owner from its switch (upstream #620, NevesHenry).
     var rotatesContentServers = true
@@ -102,7 +102,7 @@ final class DepotDownloader {
         config.requestCachePolicy = .reloadIgnoringLocalCacheData
         config.timeoutIntervalForRequest = 30
         config.timeoutIntervalForResource = 300
-        config.httpMaximumConnectionsPerHost = 8
+        config.httpMaximumConnectionsPerHost = 48
         return URLSession(configuration: config)
     }()
 
@@ -724,24 +724,35 @@ final class DepotDownloader {
             let paths = pathSets[index]
             // A PC answers many requests on one connection at once (for the depots it serves; the others keep the usual number).
             let maximum = peer?.serves(plan.depotID) == true ? 16 : maxConcurrentChunks, attempts = attemptsPerChunk
+            // Porthole's adaptive count: starts at 24, probes upwards while the rate rises, and backs off when it
+            // stops. A slow drive or a PC on the LAN keeps its fixed number.
+            let adaptive = gentleChunks == nil && peer?.serves(plan.depotID) != true
+            let start = gentleChunks ?? maximum
+            var controller = ContentConcurrencyController(start: start, floor: max(1, min(start, 8)),
+                                                          ceiling: max(start, adaptive ? 96 : maximum))
             try await withThrowingTaskGroup(of: (UInt64, UInt64, Bool).self) { group in
                 var next = 0
+                var inFlight = 0
+                var networkBytes: UInt64 = 0
                 func enqueue() {
                     guard next < work.count else { return }
                     let item = work[next]; next += 1
                     let chunk = plan.manifest.files[item.file].chunks[item.chunk]
                     let path = paths[item.file]
+                    inFlight += 1
                     group.addTask {
                         try await fetchChunk(chunk, plan: plan, peer: peer, path: path, attempts: attempts, seed: item.file &+ item.chunk)
                         return (item.key, UInt64(chunk.compressedSize), false)
                     }
                 }
-                for _ in 0..<min(gentleChunks ?? maximum, work.count) { enqueue() }
+                for _ in 0..<min(controller.target, work.count) { enqueue() }
                 for try await (key, bytes, reused) in group {
+                    inFlight -= 1
                     journal.append(key)
                     state.doneBytes += bytes
-                    if reused { state.reusedBytes += bytes }
-                    enqueue()
+                    if reused { state.reusedBytes += bytes } else { networkBytes += bytes }
+                    if adaptive { controller.observe(totalBytes: networkBytes, now: Date()) }
+                    while inFlight < controller.target && next < work.count { enqueue() }
                     let now = Date()
                     if now.timeIntervalSince(lastReport) >= 0.25 {
                         lastReport = now
@@ -1545,6 +1556,51 @@ final class ChunkDigestCheck: @unchecked Sendable {
     func summary() -> String {
         lock.lock(); defer { lock.unlock() }
         return "chunk-sha checked=\(checked) mismatched=\(mismatched)\(refusing ? " enforced" : "")"
+    }
+}
+
+/// Adapted from Porthole's ConcurrencyController (GPL-3.0-or-later): keeps as many chunk requests in flight as the
+/// connection can carry. It starts at the usual count, probes upwards while the download rate keeps rising, backs
+/// off when the rate falls, and tries again after it has been steady for a while.
+struct ContentConcurrencyController {
+    private(set) var target: Int
+    private let floor: Int
+    private let ceiling: Int
+    private let step = 6
+    private var windowStart: Date?
+    private var windowBytes: UInt64 = 0
+    private var lastRate = 0.0
+    private var settledRate = 0.0
+    private var probing = false
+    private var held = 0
+
+    init(start: Int, floor: Int, ceiling: Int) {
+        target = min(max(start, floor), ceiling)
+        self.floor = floor
+        self.ceiling = ceiling
+    }
+
+    private mutating func probe(settleAt rate: Double) {
+        if target + step <= ceiling { target += step; probing = true }
+        else { probing = false; held = 0; settledRate = rate }
+    }
+
+    mutating func observe(totalBytes: UInt64, now: Date) {
+        guard let start = windowStart else { windowStart = now; windowBytes = totalBytes; return }
+        let elapsed = now.timeIntervalSince(start)
+        guard elapsed >= 3 else { return }
+        let rate = Double(totalBytes &- windowBytes) / elapsed
+        windowStart = now; windowBytes = totalBytes
+        defer { lastRate = rate }
+        if lastRate == 0 { probe(settleAt: rate); return }
+        if probing {
+            if rate > lastRate * 1.05 { probe(settleAt: rate) }
+            else { target = max(floor, target - step); probing = false; held = 0; settledRate = max(rate, lastRate) }
+        } else {
+            held += 1
+            if rate < settledRate * 0.75 { target = max(floor, target - 2); settledRate = rate; held = 0 }
+            else if held >= 6 { settledRate = max(settledRate * 0.9, rate); probe(settleAt: rate) }
+        }
     }
 }
 

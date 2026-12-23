@@ -65,7 +65,7 @@ check("the downloader knows only a rule it may be given (nil until then), and wi
       and "let maximum = peer?.serves(plan.depotID) == true ? 16 : maxConcurrentChunks, attempts = attemptsPerChunk" in depot
       and "for _ in 0..<min(gentleChunks ?? maximum, work.count) { enqueue() }" in depot
       and "let maximum = await Self.gentleChunks?(folder) ?? maxConcurrentChunks" in depot
-      and "private let maxConcurrentChunks = 8" in depot)
+      and "private let maxConcurrentChunks = 24" in depot)
 check("the plain file knows nothing of the app's drives, settings or log",
       all(x not in plain for x in ("MadeiraConfig", "ExternalDrives", "LogStore", "SteamLog", "import UIKit", "import SwiftUI")))
 check("the key is off unless it is 1, and four chunks is the gentle number", 'static let key = "drive-gentle-writes"' in plain and "static let chunks = 4" in plain
