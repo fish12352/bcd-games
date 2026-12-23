@@ -3680,6 +3680,16 @@
         }
       }
     },
+    "Hong Kong": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "香港"
+          }
+        }
+      }
+    },
     "How 32-bit Direct3D 9 games draw: through the emulated frontend, the standard, or a native ARM64 one.": {
       "localizations": {
         "zh-Hans": {
@@ -4584,6 +4594,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在查找…"
+          }
+        }
+      }
+    },
+    "Los Angeles": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "洛杉矶"
           }
         }
       }
@@ -7170,6 +7190,16 @@
         }
       }
     },
+    "Some networks get only plain-HTTP Steam content servers, which iOS blocks. Choose a region that returns HTTPS servers; Hong Kong is tested. Applies to the next download.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分网络只能获取纯 HTTP 的 Steam 内容服务器，而 iOS 会拦截这些连接。请选择能返回 HTTPS 服务器的地区；香港地区已测试。下次下载时生效。"
+          }
+        }
+      }
+    },
     "Something new to set up": {
       "localizations": {
         "zh-Hans": {
@@ -7226,6 +7256,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "速度与功耗"
+          }
+        }
+      }
+    },
+    "Standard": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准"
+          }
+        }
+      }
+    },
+    "Standard (off)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准（关闭）"
+          }
+        }
+      }
+    },
+    "Standard (on)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准（开启）"
           }
         }
       }
@@ -7367,6 +7427,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Steam 客户端"
+          }
+        }
+      }
+    },
+    "Steam download region": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steam 下载地区"
           }
         }
       }
@@ -8187,6 +8257,16 @@
         }
       }
     },
+    "Tokyo": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "东京"
+          }
+        }
+      }
+    },
     "Tools in the in-game menu": {
       "localizations": {
         "zh-Hans": {
@@ -8979,6 +9059,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "尚未读取你的订阅。"
+          }
+        }
+      }
+    },
+    "Yours: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的设置：%@"
           }
         }
       }

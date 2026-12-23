@@ -307,9 +307,9 @@ extension BCDSectionKit {
                 .frame(width: 46, height: 46)
                 .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(text).bcdFont(.heading, 20).fixedSize(horizontal: false, vertical: true)
+                    Text(LocalizedStringKey(text)).bcdFont(.heading, 20).fixedSize(horizontal: false, vertical: true)
                     if let detail {
-                        Text(detail).bcdFont(.body, 14).foregroundStyle(BCDStyle.textSoft)
+                        Text(LocalizedStringKey(detail)).bcdFont(.body, 14).foregroundStyle(BCDStyle.textSoft)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }
@@ -326,7 +326,7 @@ extension BCDSectionKit {
         var tone: Tone = .soft
         var body: some View {
             Label {
-                Text(text).fixedSize(horizontal: false, vertical: true)
+                Text(LocalizedStringKey(text)).fixedSize(horizontal: false, vertical: true)
             } icon: {
                 Image(systemName: symbol)
             }
@@ -409,7 +409,7 @@ extension BCDSectionKit {
             Button { if enabled { action() } } label: {
                 HStack(spacing: 8) {
                     if let symbol { Image(systemName: symbol).font(.system(size: 15, weight: .semibold)) }
-                    Text(title).lineLimit(2).multilineTextAlignment(.center).minimumScaleFactor(0.9)
+                    Text(LocalizedStringKey(title)).lineLimit(2).multilineTextAlignment(.center).minimumScaleFactor(0.9)
                 }
             }
             .buttonStyle(KitButtonStyle(kind: kind, fill: fill))
@@ -473,9 +473,9 @@ extension BCDSectionKit {
             Button { if enabled { set(!isOn) } } label: {
                 HStack(alignment: .center, spacing: 14) {
                     VStack(alignment: .leading, spacing: 3) {
-                        Text(title).bcdFont(.label, 16).foregroundStyle(BCDStyle.text)
+                        Text(LocalizedStringKey(title)).bcdFont(.label, 16).foregroundStyle(BCDStyle.text)
                         if let detail {
-                            Text(detail).bcdFont(.body, 13).foregroundStyle(BCDStyle.textSoft)
+                            Text(LocalizedStringKey(detail)).bcdFont(.body, 13).foregroundStyle(BCDStyle.textSoft)
                                 .fixedSize(horizontal: false, vertical: true)
                         }
                     }
@@ -516,8 +516,8 @@ extension BCDSectionKit {
                         .foregroundStyle(BCDStyle.glow).frame(width: 30)
                         .accessibilityHidden(true)
                     VStack(alignment: .leading, spacing: 3) {
-                        Text(title).bcdFont(.heading, 17).foregroundStyle(BCDStyle.text)
-                        Text(detail).bcdFont(.body, 13).foregroundStyle(BCDStyle.textSoft)
+                        Text(LocalizedStringKey(title)).bcdFont(.heading, 17).foregroundStyle(BCDStyle.text)
+                        Text(LocalizedStringKey(detail)).bcdFont(.body, 13).foregroundStyle(BCDStyle.textSoft)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -555,7 +555,7 @@ extension BCDSectionKit {
                     let on = option.value == selected
                     let id = idPrefix + String(index)
                     Button { choose(option.value) } label: {
-                        Text(option.title)
+                        Text(LocalizedStringKey(option.title))
                             .bcdFont(.label, 14).lineLimit(1).minimumScaleFactor(0.8)
                             .foregroundStyle(on ? BCDStyle.ground : BCDStyle.textSoft)
                             .padding(.horizontal, 14).frame(maxWidth: .infinity, minHeight: 38)
