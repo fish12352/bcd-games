@@ -57,9 +57,9 @@ cmake -S "$SRC" -B "$B" -G Ninja -DCMAKE_BUILD_TYPE=Release \
 cmake --build "$B" --target wow64fex -j"$JOBS" > "$B.build.log" 2>&1 \
     || { grep -m 20 "error" "$B.build.log"; exit 1; }
 
-"$MINGW/llvm-readobj" --coff-exports "$B/Bin/libwow64fex.dll" | awk '$1 == "Name:" { print $2 }' | sort > "$B.new-exports"
+"$MINGW/llvm-readobj" --coff-exports "$B/Bin/libwow64fex.dll" | awk '$1 == "Name:" { print $2 }' | LC_ALL=C sort > "$B.new-exports"
 # The exports wow64.dll and the app expect (tools/xtajit-wow64.exports, the list of the module BCD 0.1.1023 shipped).
-if ! diff "$R/tools/xtajit-wow64.exports" "$B.new-exports"; then
+if ! diff <(LC_ALL=C sort "$R/tools/xtajit-wow64.exports") "$B.new-exports"; then
     echo "::error::the rebuilt WOW64 module's exports differ from tools/xtajit-wow64.exports"
     exit 1
 fi
